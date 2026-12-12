@@ -1,0 +1,10 @@
+{
+    "best_model": "Random Forest",
+    "training_data_months": 57,
+    "trained_through": "2024-12-01",
+    "next_month_prediction": 19706.807961845243,
+    "test_metrics": {
+        "MAE": 4027.1147147470215,
+        "RMSE": 5189.680321917058
+    }
+}
