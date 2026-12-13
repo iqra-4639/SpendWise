@@ -4,9 +4,15 @@
 |---|---|
 | Dataset | Personal Finance Data (synthetic transactions) |
 | Author / source | Ramya Pintchy, Kaggle: https://www.kaggle.com/datasets/ramyapintchy/personal-finance-data |
+<<<<<<< HEAD
 | Licence | MIT |
 | Rows | 1500 |
 | Date range | 2020-01-02 to 2024-12-29 |
+=======
+| Licence |  |
+| Rows | 1500: run `len(pd.read_csv("data/Personal_Finance_Dataset.csv"))` |
+| Date range | 01-02-20  -  12-29-24 |
+>>>>>>> efd796e (Update README and project documentation)
 | Columns | Date, Transaction Description, Category, Amount, Type |
 | Personal data | None. The data is synthetic. |
 | Download | Download `Personal_Finance_Dataset.csv` from the Kaggle page and place it in this folder. |
