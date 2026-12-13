@@ -1,10 +1,36 @@
 {
-    "best_model": "Random Forest",
-    "training_data_months": 57,
-    "trained_through": "2024-12-01",
-    "next_month_prediction": 19706.807961845243,
-    "test_metrics": {
-        "MAE": 4027.1147147470215,
-        "RMSE": 5189.680321917058
-    }
+  "trained_on": "2026-12-13",
+  "data_file": "Personal_Finance_Dataset.csv",
+  "months_of_history": 60,
+  "selected_model": "Decision Tree Regression",
+  "tuned_params": {
+    "max_depth": 2,
+    "min_samples_leaf": 4
+  },
+  "features": [
+    "time_index",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "rolling_mean_3",
+    "rolling_mean_6",
+    "month_sin",
+    "month_cos"
+  ],
+  "random_seed": 42,
+  "split": {
+    "test_fraction": 0.2,
+    "validation_fraction": 0.15,
+    "train": "2020-07 to 2023-04 (34 months)",
+    "validation": "2023-05 to 2024-01 (9 months)",
+    "test": "2024-02 to 2024-12 (11 months)"
+  },
+  "test_metrics": {
+    "MAE": 5210.09776674306,
+    "RMSE": 5791.417184623422,
+    "R2": -1.737410617365184,
+    "MAPE": 32.5445547414665
+  },
+  "next_month_prediction": 17592.823225806453,
+  "intended_use": "Personal budgeting and learning; not financial advice."
 }

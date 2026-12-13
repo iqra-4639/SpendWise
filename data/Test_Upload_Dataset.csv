@@ -1,0 +1,1514 @@
+Date,Transaction Description,Category,Amount,Type
+2020-01-01,Monthly salary,Salary,3518.28,Income
+2020-01-01,Rent payment,Rent,1200.0,Expense
+2020-01-02,Food purchase,Food & Drink,41.26,Expense
+2020-01-02,Shopping,Shopping,111.97,Expense
+2020-01-03,Food purchase,Food & Drink,36.64,Expense
+2020-01-03,Food purchase,Food & Drink,12.23,Expense
+2020-01-06,Food purchase,Food & Drink,44.15,Expense
+2020-01-06,Entertainment,Entertainment,36.41,Expense
+2020-01-08,Food purchase,Food & Drink,36.53,Expense
+2020-01-10,Utility bills,Utilities,137.52,Expense
+2020-01-10,Entertainment,Entertainment,36.13,Expense
+2020-01-10,Gym / health,Health & Fitness,63.49,Expense
+2020-01-11,Food purchase,Food & Drink,32.54,Expense
+2020-01-12,Food purchase,Food & Drink,25.52,Expense
+2020-01-12,Entertainment,Entertainment,31.67,Expense
+2020-01-14,Shopping,Shopping,48.51,Expense
+2020-01-15,Food purchase,Food & Drink,42.44,Expense
+2020-01-16,Food purchase,Food & Drink,38.97,Expense
+2020-01-18,Food purchase,Food & Drink,22.41,Expense
+2020-01-19,Shopping,Shopping,53.36,Expense
+2020-01-21,Food purchase,Food & Drink,14.48,Expense
+2020-01-22,Shopping,Shopping,86.01,Expense
+2020-01-23,Food purchase,Food & Drink,25.76,Expense
+2020-01-23,Entertainment,Entertainment,20.85,Expense
+2020-01-24,Food purchase,Food & Drink,17.95,Expense
+2020-01-25,Food purchase,Food & Drink,34.41,Expense
+2020-01-26,Shopping,Shopping,146.1,Expense
+2020-02-01,Monthly salary,Salary,3544.6,Income
+2020-02-01,Rent payment,Rent,1203.6,Expense
+2020-02-04,Food purchase,Food & Drink,26.57,Expense
+2020-02-06,Food purchase,Food & Drink,37.65,Expense
+2020-02-07,Food purchase,Food & Drink,33.49,Expense
+2020-02-07,Entertainment,Entertainment,33.48,Expense
+2020-02-08,Gym / health,Health & Fitness,63.29,Expense
+2020-02-09,Food purchase,Food & Drink,14.94,Expense
+2020-02-09,Shopping,Shopping,82.65,Expense
+2020-02-10,Utility bills,Utilities,156.97,Expense
+2020-02-13,Food purchase,Food & Drink,14.94,Expense
+2020-02-16,Food purchase,Food & Drink,30.0,Expense
+2020-02-17,Shopping,Shopping,96.72,Expense
+2020-02-18,Shopping,Shopping,97.4,Expense
+2020-02-19,Food purchase,Food & Drink,37.44,Expense
+2020-02-22,Food purchase,Food & Drink,38.28,Expense
+2020-02-22,Food purchase,Food & Drink,34.78,Expense
+2020-02-23,Shopping,Shopping,33.8,Expense
+2020-02-24,Food purchase,Food & Drink,23.63,Expense
+2020-02-24,Food purchase,Food & Drink,10.29,Expense
+2020-02-24,Food purchase,Food & Drink,36.89,Expense
+2020-02-24,Entertainment,Entertainment,17.68,Expense
+2020-02-24,Entertainment,Entertainment,28.3,Expense
+2020-02-26,Food purchase,Food & Drink,33.99,Expense
+2020-02-28,Entertainment,Entertainment,25.6,Expense
+2020-03-01,Monthly salary,Salary,3474.36,Income
+2020-03-01,Rent payment,Rent,1207.2,Expense
+2020-03-01,Gym / health,Health & Fitness,66.37,Expense
+2020-03-03,Food purchase,Food & Drink,35.49,Expense
+2020-03-03,Food purchase,Food & Drink,26.32,Expense
+2020-03-03,Food purchase,Food & Drink,43.93,Expense
+2020-03-03,Shopping,Shopping,139.14,Expense
+2020-03-03,Shopping,Shopping,85.2,Expense
+2020-03-05,Food purchase,Food & Drink,15.42,Expense
+2020-03-07,Food purchase,Food & Drink,32.25,Expense
+2020-03-08,Shopping,Shopping,84.43,Expense
+2020-03-09,Food purchase,Food & Drink,22.8,Expense
+2020-03-10,Utility bills,Utilities,152.8,Expense
+2020-03-11,Food purchase,Food & Drink,34.7,Expense
+2020-03-12,Food purchase,Food & Drink,15.94,Expense
+2020-03-14,Food purchase,Food & Drink,25.77,Expense
+2020-03-17,Entertainment,Entertainment,53.87,Expense
+2020-03-19,Food purchase,Food & Drink,24.37,Expense
+2020-03-20,Food purchase,Food & Drink,23.48,Expense
+2020-03-20,Shopping,Shopping,67.12,Expense
+2020-03-21,Food purchase,Food & Drink,27.7,Expense
+2020-03-21,Shopping,Shopping,63.05,Expense
+2020-03-22,Food purchase,Food & Drink,37.48,Expense
+2020-03-23,Food purchase,Food & Drink,10.86,Expense
+2020-03-23,Entertainment,Entertainment,23.09,Expense
+2020-03-26,Food purchase,Food & Drink,19.42,Expense
+2020-03-27,Food purchase,Food & Drink,14.21,Expense
+2020-04-01,Monthly salary,Salary,3513.96,Income
+2020-04-01,Rent payment,Rent,1210.8,Expense
+2020-04-01,Food purchase,Food & Drink,27.12,Expense
+2020-04-01,Entertainment,Entertainment,52.65,Expense
+2020-04-01,Entertainment,Entertainment,21.5,Expense
+2020-04-04,Food purchase,Food & Drink,33.04,Expense
+2020-04-05,Food purchase,Food & Drink,16.11,Expense
+2020-04-05,Shopping,Shopping,87.6,Expense
+2020-04-06,Food purchase,Food & Drink,15.19,Expense
+2020-04-09,Food purchase,Food & Drink,43.94,Expense
+2020-04-10,Utility bills,Utilities,151.61,Expense
+2020-04-10,Food purchase,Food & Drink,13.74,Expense
+2020-04-10,Shopping,Shopping,83.41,Expense
+2020-04-12,Food purchase,Food & Drink,27.54,Expense
+2020-04-14,Food purchase,Food & Drink,13.01,Expense
+2020-04-17,Food purchase,Food & Drink,13.07,Expense
+2020-04-17,Food purchase,Food & Drink,42.76,Expense
+2020-04-17,Food purchase,Food & Drink,30.96,Expense
+2020-04-17,Shopping,Shopping,62.6,Expense
+2020-04-19,Food purchase,Food & Drink,43.21,Expense
+2020-04-22,Food purchase,Food & Drink,11.56,Expense
+2020-04-22,Food purchase,Food & Drink,27.28,Expense
+2020-04-26,Gym / health,Health & Fitness,58.22,Expense
+2020-04-27,Shopping,Shopping,93.31,Expense
+2020-04-28,Food purchase,Food & Drink,22.34,Expense
+2020-05-01,Monthly salary,Salary,3399.52,Income
+2020-05-01,Rent payment,Rent,1214.4,Expense
+2020-05-02,Shopping,Shopping,150.87,Expense
+2020-05-04,Food purchase,Food & Drink,23.26,Expense
+2020-05-05,Shopping,Shopping,121.27,Expense
+2020-05-07,Shopping,Shopping,93.37,Expense
+2020-05-08,Food purchase,Food & Drink,33.48,Expense
+2020-05-09,Food purchase,Food & Drink,19.19,Expense
+2020-05-09,Entertainment,Entertainment,45.31,Expense
+2020-05-10,Utility bills,Utilities,145.96,Expense
+2020-05-11,Entertainment,Entertainment,49.19,Expense
+2020-05-11,Gym / health,Health & Fitness,77.76,Expense
+2020-05-12,Entertainment,Entertainment,19.48,Expense
+2020-05-13,Food purchase,Food & Drink,21.35,Expense
+2020-05-14,Entertainment,Entertainment,50.34,Expense
+2020-05-15,Shopping,Shopping,83.2,Expense
+2020-05-16,Food purchase,Food & Drink,39.51,Expense
+2020-05-18,Food purchase,Food & Drink,18.27,Expense
+2020-05-18,Food purchase,Food & Drink,28.36,Expense
+2020-05-21,Food purchase,Food & Drink,37.35,Expense
+2020-05-21,Food purchase,Food & Drink,13.94,Expense
+2020-05-23,Food purchase,Food & Drink,43.87,Expense
+2020-05-25,Shopping,Shopping,138.54,Expense
+2020-05-26,Food purchase,Food & Drink,11.45,Expense
+2020-05-28,Food purchase,Food & Drink,15.95,Expense
+2020-06-01,Monthly salary,Salary,3417.91,Income
+2020-06-01,Rent payment,Rent,1218.0,Expense
+2020-06-02,Food purchase,Food & Drink,15.6,Expense
+2020-06-04,Food purchase,Food & Drink,34.81,Expense
+2020-06-04,Shopping,Shopping,143.43,Expense
+2020-06-04,Entertainment,Entertainment,45.5,Expense
+2020-06-05,Food purchase,Food & Drink,14.83,Expense
+2020-06-07,Food purchase,Food & Drink,34.22,Expense
+2020-06-08,Food purchase,Food & Drink,37.77,Expense
+2020-06-09,Food purchase,Food & Drink,44.67,Expense
+2020-06-10,Utility bills,Utilities,197.44,Expense
+2020-06-11,Food purchase,Food & Drink,41.22,Expense
+2020-06-12,Entertainment,Entertainment,28.97,Expense
+2020-06-14,Food purchase,Food & Drink,15.26,Expense
+2020-06-14,Gym / health,Health & Fitness,78.95,Expense
+2020-06-15,Food purchase,Food & Drink,10.65,Expense
+2020-06-15,Travel,Travel,437.67,Expense
+2020-06-17,Food purchase,Food & Drink,17.13,Expense
+2020-06-22,Food purchase,Food & Drink,17.25,Expense
+2020-06-23,Shopping,Shopping,120.46,Expense
+2020-06-24,Food purchase,Food & Drink,16.52,Expense
+2020-06-24,Shopping,Shopping,45.52,Expense
+2020-06-25,Shopping,Shopping,117.59,Expense
+2020-06-28,Food purchase,Food & Drink,28.14,Expense
+2020-07-01,Monthly salary,Salary,3486.57,Income
+2020-07-01,Rent payment,Rent,1221.6,Expense
+2020-07-04,Shopping,Shopping,82.57,Expense
+2020-07-05,Food purchase,Food & Drink,13.95,Expense
+2020-07-06,Food purchase,Food & Drink,38.84,Expense
+2020-07-07,Entertainment,Entertainment,49.44,Expense
+2020-07-09,Food purchase,Food & Drink,38.57,Expense
+2020-07-10,Utility bills,Utilities,181.06,Expense
+2020-07-10,Food purchase,Food & Drink,31.77,Expense
+2020-07-11,Shopping,Shopping,110.18,Expense
+2020-07-12,Food purchase,Food & Drink,31.42,Expense
+2020-07-15,Food purchase,Food & Drink,41.1,Expense
+2020-07-18,Food purchase,Food & Drink,15.18,Expense
+2020-07-18,Food purchase,Food & Drink,10.82,Expense
+2020-07-21,Food purchase,Food & Drink,44.61,Expense
+2020-07-22,Food purchase,Food & Drink,14.07,Expense
+2020-07-22,Food purchase,Food & Drink,24.88,Expense
+2020-07-23,Gym / health,Health & Fitness,33.93,Expense
+2020-07-24,Food purchase,Food & Drink,18.47,Expense
+2020-07-24,Entertainment,Entertainment,20.09,Expense
+2020-07-25,Shopping,Shopping,60.82,Expense
+2020-07-27,Food purchase,Food & Drink,26.83,Expense
+2020-07-27,Shopping,Shopping,85.99,Expense
+2020-08-01,Monthly salary,Salary,3477.91,Income
+2020-08-01,Rent payment,Rent,1225.2,Expense
+2020-08-01,Food purchase,Food & Drink,16.45,Expense
+2020-08-02,Food purchase,Food & Drink,34.54,Expense
+2020-08-02,Shopping,Shopping,59.64,Expense
+2020-08-03,Gym / health,Health & Fitness,77.84,Expense
+2020-08-05,Food purchase,Food & Drink,16.13,Expense
+2020-08-05,Food purchase,Food & Drink,15.7,Expense
+2020-08-07,Shopping,Shopping,100.62,Expense
+2020-08-07,Shopping,Shopping,81.63,Expense
+2020-08-08,Food purchase,Food & Drink,14.34,Expense
+2020-08-08,Shopping,Shopping,76.41,Expense
+2020-08-10,Utility bills,Utilities,182.77,Expense
+2020-08-12,Food purchase,Food & Drink,28.24,Expense
+2020-08-15,Entertainment,Entertainment,53.61,Expense
+2020-08-16,Food purchase,Food & Drink,12.19,Expense
+2020-08-16,Shopping,Shopping,52.87,Expense
+2020-08-21,Food purchase,Food & Drink,40.63,Expense
+2020-08-23,Food purchase,Food & Drink,21.57,Expense
+2020-08-24,Food purchase,Food & Drink,21.3,Expense
+2020-08-24,Food purchase,Food & Drink,31.33,Expense
+2020-08-26,Food purchase,Food & Drink,43.12,Expense
+2020-08-26,Entertainment,Entertainment,19.99,Expense
+2020-09-01,Monthly salary,Salary,3395.32,Income
+2020-09-01,Rent payment,Rent,1228.8,Expense
+2020-09-04,Food purchase,Food & Drink,28.67,Expense
+2020-09-07,Shopping,Shopping,147.32,Expense
+2020-09-10,Utility bills,Utilities,164.73,Expense
+2020-09-10,Shopping,Shopping,114.98,Expense
+2020-09-11,Shopping,Shopping,75.74,Expense
+2020-09-13,Food purchase,Food & Drink,25.18,Expense
+2020-09-13,Gym / health,Health & Fitness,74.17,Expense
+2020-09-14,Food purchase,Food & Drink,18.58,Expense
+2020-09-17,Food purchase,Food & Drink,33.27,Expense
+2020-09-18,Food purchase,Food & Drink,15.25,Expense
+2020-09-19,Entertainment,Entertainment,37.52,Expense
+2020-09-20,Food purchase,Food & Drink,19.79,Expense
+2020-09-21,Food purchase,Food & Drink,29.45,Expense
+2020-09-21,Shopping,Shopping,77.35,Expense
+2020-09-22,Food purchase,Food & Drink,38.16,Expense
+2020-09-23,Food purchase,Food & Drink,45.35,Expense
+2020-09-25,Food purchase,Food & Drink,24.04,Expense
+2020-09-26,Food purchase,Food & Drink,38.98,Expense
+2020-09-26,Entertainment,Entertainment,30.49,Expense
+2020-09-28,Food purchase,Food & Drink,26.83,Expense
+2020-10-01,Monthly salary,Salary,3526.34,Income
+2020-10-01,Rent payment,Rent,1232.4,Expense
+2020-10-01,Shopping,Shopping,88.24,Expense
+2020-10-03,Food purchase,Food & Drink,13.31,Expense
+2020-10-04,Gym / health,Health & Fitness,35.31,Expense
+2020-10-05,Food purchase,Food & Drink,17.55,Expense
+2020-10-05,Food purchase,Food & Drink,31.61,Expense
+2020-10-10,Utility bills,Utilities,163.99,Expense
+2020-10-14,Entertainment,Entertainment,58.44,Expense
+2020-10-15,Food purchase,Food & Drink,20.63,Expense
+2020-10-15,Food purchase,Food & Drink,15.02,Expense
+2020-10-15,Food purchase,Food & Drink,15.21,Expense
+2020-10-15,Shopping,Shopping,51.92,Expense
+2020-10-15,Entertainment,Entertainment,43.12,Expense
+2020-10-16,Food purchase,Food & Drink,33.02,Expense
+2020-10-17,Shopping,Shopping,42.52,Expense
+2020-10-17,Shopping,Shopping,95.22,Expense
+2020-10-18,Food purchase,Food & Drink,36.36,Expense
+2020-10-18,Shopping,Shopping,100.43,Expense
+2020-10-21,Food purchase,Food & Drink,35.24,Expense
+2020-10-22,Entertainment,Entertainment,52.34,Expense
+2020-10-23,Food purchase,Food & Drink,38.4,Expense
+2020-10-23,Food purchase,Food & Drink,19.38,Expense
+2020-10-24,Entertainment,Entertainment,20.82,Expense
+2020-10-25,Food purchase,Food & Drink,32.35,Expense
+2020-10-27,Food purchase,Food & Drink,44.74,Expense
+2020-10-28,Food purchase,Food & Drink,44.27,Expense
+2020-11-01,Monthly salary,Salary,3522.1,Income
+2020-11-01,Rent payment,Rent,1236.0,Expense
+2020-11-01,Food purchase,Food & Drink,44.59,Expense
+2020-11-01,Shopping,Shopping,212.67,Expense
+2020-11-04,Shopping,Shopping,165.77,Expense
+2020-11-04,Shopping,Shopping,185.12,Expense
+2020-11-05,Food purchase,Food & Drink,44.05,Expense
+2020-11-05,Food purchase,Food & Drink,44.05,Expense
+2020-11-08,Food purchase,Food & Drink,21.64,Expense
+2020-11-08,Food purchase,Food & Drink,33.27,Expense
+2020-11-09,Food purchase,Food & Drink,15.63,Expense
+2020-11-09,Entertainment,Entertainment,29.44,Expense
+2020-11-10,Utility bills,Utilities,164.66,Expense
+2020-11-10,Food purchase,Food & Drink,37.79,Expense
+2020-11-13,Food purchase,Food & Drink,36.61,Expense
+2020-11-13,Shopping,Shopping,140.12,Expense
+2020-11-13,Entertainment,Entertainment,58.02,Expense
+2020-11-14,Food purchase,Food & Drink,45.87,Expense
+2020-11-16,Food purchase,Food & Drink,24.12,Expense
+2020-11-16,Food purchase,Food & Drink,38.43,Expense
+2020-11-16,Shopping,Shopping,139.29,Expense
+2020-11-18,Food purchase,Food & Drink,23.43,Expense
+2020-11-18,Food purchase,Food & Drink,23.87,Expense
+2020-11-21,Food purchase,Food & Drink,42.69,Expense
+2020-11-21,Food purchase,Food & Drink,14.57,Expense
+2020-11-21,Gym / health,Health & Fitness,36.6,Expense
+2020-11-22,Food purchase,Food & Drink,34.5,Expense
+2020-12-01,Monthly salary,Salary,3361.39,Income
+2020-12-01,Rent payment,Rent,1239.6,Expense
+2020-12-02,Food purchase,Food & Drink,12.2,Expense
+2020-12-03,Food purchase,Food & Drink,11.38,Expense
+2020-12-03,Gym / health,Health & Fitness,39.01,Expense
+2020-12-06,Food purchase,Food & Drink,34.06,Expense
+2020-12-07,Food purchase,Food & Drink,15.5,Expense
+2020-12-07,Food purchase,Food & Drink,38.41,Expense
+2020-12-08,Food purchase,Food & Drink,14.18,Expense
+2020-12-09,Food purchase,Food & Drink,12.4,Expense
+2020-12-10,Utility bills,Utilities,155.6,Expense
+2020-12-13,Shopping,Shopping,74.36,Expense
+2020-12-15,Entertainment,Entertainment,44.78,Expense
+2020-12-17,Food purchase,Food & Drink,18.95,Expense
+2020-12-18,Food purchase,Food & Drink,42.76,Expense
+2020-12-19,Food purchase,Food & Drink,34.4,Expense
+2020-12-19,Shopping,Shopping,233.6,Expense
+2020-12-20,Food purchase,Food & Drink,40.59,Expense
+2020-12-20,Shopping,Shopping,57.55,Expense
+2020-12-20,Entertainment,Entertainment,50.14,Expense
+2020-12-23,Food purchase,Food & Drink,43.25,Expense
+2020-12-23,Food purchase,Food & Drink,39.31,Expense
+2020-12-23,Shopping,Shopping,202.72,Expense
+2020-12-24,Shopping,Shopping,215.79,Expense
+2020-12-24,Travel,Travel,396.32,Expense
+2020-12-26,Food purchase,Food & Drink,10.53,Expense
+2020-12-28,Food purchase,Food & Drink,33.84,Expense
+2021-01-01,Monthly salary,Salary,3446.71,Income
+2021-01-01,Rent payment,Rent,1243.2,Expense
+2021-01-01,Food purchase,Food & Drink,42.42,Expense
+2021-01-02,Food purchase,Food & Drink,36.09,Expense
+2021-01-03,Entertainment,Entertainment,35.49,Expense
+2021-01-04,Entertainment,Entertainment,21.79,Expense
+2021-01-04,Entertainment,Entertainment,28.5,Expense
+2021-01-05,Food purchase,Food & Drink,17.01,Expense
+2021-01-07,Food purchase,Food & Drink,21.29,Expense
+2021-01-08,Food purchase,Food & Drink,31.12,Expense
+2021-01-09,Gym / health,Health & Fitness,62.73,Expense
+2021-01-10,Utility bills,Utilities,151.1,Expense
+2021-01-11,Food purchase,Food & Drink,26.99,Expense
+2021-01-12,Food purchase,Food & Drink,13.69,Expense
+2021-01-12,Shopping,Shopping,118.08,Expense
+2021-01-13,Shopping,Shopping,49.53,Expense
+2021-01-17,Shopping,Shopping,111.79,Expense
+2021-01-18,Food purchase,Food & Drink,32.71,Expense
+2021-01-18,Food purchase,Food & Drink,15.62,Expense
+2021-01-20,Food purchase,Food & Drink,45.9,Expense
+2021-01-20,Shopping,Shopping,90.03,Expense
+2021-01-21,Food purchase,Food & Drink,12.34,Expense
+2021-01-27,Shopping,Shopping,94.28,Expense
+2021-01-28,Food purchase,Food & Drink,38.79,Expense
+2021-02-01,Monthly salary,Salary,3498.45,Income
+2021-02-01,Rent payment,Rent,1246.8,Expense
+2021-02-03,Food purchase,Food & Drink,30.96,Expense
+2021-02-04,Shopping,Shopping,93.96,Expense
+2021-02-07,Food purchase,Food & Drink,30.36,Expense
+2021-02-09,Food purchase,Food & Drink,27.63,Expense
+2021-02-10,Utility bills,Utilities,159.62,Expense
+2021-02-12,Food purchase,Food & Drink,18.3,Expense
+2021-02-12,Food purchase,Food & Drink,18.59,Expense
+2021-02-15,Food purchase,Food & Drink,23.51,Expense
+2021-02-15,Shopping,Shopping,141.69,Expense
+2021-02-15,Entertainment,Entertainment,38.69,Expense
+2021-02-16,Food purchase,Food & Drink,34.12,Expense
+2021-02-17,Food purchase,Food & Drink,11.7,Expense
+2021-02-17,Food purchase,Food & Drink,35.92,Expense
+2021-02-19,Food purchase,Food & Drink,21.89,Expense
+2021-02-23,Food purchase,Food & Drink,26.08,Expense
+2021-02-23,Entertainment,Entertainment,30.29,Expense
+2021-02-24,Gym / health,Health & Fitness,37.19,Expense
+2021-02-26,Shopping,Shopping,96.04,Expense
+2021-02-27,Food purchase,Food & Drink,21.92,Expense
+2021-02-27,Shopping,Shopping,123.02,Expense
+2021-03-01,Monthly salary,Salary,3539.94,Income
+2021-03-01,Rent payment,Rent,1250.4,Expense
+2021-03-02,Food purchase,Food & Drink,20.65,Expense
+2021-03-02,Food purchase,Food & Drink,10.96,Expense
+2021-03-05,Shopping,Shopping,135.83,Expense
+2021-03-06,Entertainment,Entertainment,62.07,Expense
+2021-03-07,Food purchase,Food & Drink,14.78,Expense
+2021-03-09,Food purchase,Food & Drink,36.15,Expense
+2021-03-10,Utility bills,Utilities,169.32,Expense
+2021-03-10,Food purchase,Food & Drink,21.87,Expense
+2021-03-11,Food purchase,Food & Drink,10.81,Expense
+2021-03-12,Food purchase,Food & Drink,35.5,Expense
+2021-03-13,Entertainment,Entertainment,19.38,Expense
+2021-03-14,Shopping,Shopping,52.0,Expense
+2021-03-15,Food purchase,Food & Drink,46.72,Expense
+2021-03-15,Entertainment,Entertainment,34.04,Expense
+2021-03-16,Food purchase,Food & Drink,16.73,Expense
+2021-03-17,Food purchase,Food & Drink,23.73,Expense
+2021-03-19,Food purchase,Food & Drink,29.57,Expense
+2021-03-20,Food purchase,Food & Drink,24.0,Expense
+2021-03-21,Food purchase,Food & Drink,40.59,Expense
+2021-03-22,Food purchase,Food & Drink,33.79,Expense
+2021-03-24,Food purchase,Food & Drink,16.02,Expense
+2021-03-24,Entertainment,Entertainment,22.27,Expense
+2021-03-24,Gym / health,Health & Fitness,53.86,Expense
+2021-03-26,Shopping,Shopping,100.78,Expense
+2021-03-27,Food purchase,Food & Drink,38.58,Expense
+2021-04-01,Monthly salary,Salary,3593.88,Income
+2021-04-01,Rent payment,Rent,1254.0,Expense
+2021-04-01,Entertainment,Entertainment,58.81,Expense
+2021-04-02,Food purchase,Food & Drink,30.18,Expense
+2021-04-04,Shopping,Shopping,74.06,Expense
+2021-04-05,Gym / health,Health & Fitness,41.36,Expense
+2021-04-06,Food purchase,Food & Drink,12.08,Expense
+2021-04-07,Food purchase,Food & Drink,28.38,Expense
+2021-04-07,Food purchase,Food & Drink,33.77,Expense
+2021-04-08,Food purchase,Food & Drink,41.3,Expense
+2021-04-09,Food purchase,Food & Drink,43.63,Expense
+2021-04-10,Utility bills,Utilities,152.41,Expense
+2021-04-10,Food purchase,Food & Drink,28.1,Expense
+2021-04-11,Shopping,Shopping,145.41,Expense
+2021-04-11,Entertainment,Entertainment,31.61,Expense
+2021-04-12,Entertainment,Entertainment,45.34,Expense
+2021-04-15,Food purchase,Food & Drink,41.61,Expense
+2021-04-15,Shopping,Shopping,104.98,Expense
+2021-04-16,Food purchase,Food & Drink,34.96,Expense
+2021-04-17,Food purchase,Food & Drink,13.53,Expense
+2021-04-18,Food purchase,Food & Drink,21.13,Expense
+2021-04-18,Food purchase,Food & Drink,23.86,Expense
+2021-04-19,Food purchase,Food & Drink,38.35,Expense
+2021-04-24,Shopping,Shopping,93.9,Expense
+2021-04-24,Shopping,Shopping,44.51,Expense
+2021-04-25,Food purchase,Food & Drink,41.34,Expense
+2021-04-28,Food purchase,Food & Drink,28.49,Expense
+2021-05-01,Monthly salary,Salary,3490.42,Income
+2021-05-01,Rent payment,Rent,1257.6,Expense
+2021-05-02,Entertainment,Entertainment,52.38,Expense
+2021-05-04,Food purchase,Food & Drink,10.75,Expense
+2021-05-05,Food purchase,Food & Drink,33.73,Expense
+2021-05-09,Shopping,Shopping,123.72,Expense
+2021-05-10,Utility bills,Utilities,149.37,Expense
+2021-05-13,Food purchase,Food & Drink,21.76,Expense
+2021-05-14,Gym / health,Health & Fitness,55.8,Expense
+2021-05-15,Food purchase,Food & Drink,26.62,Expense
+2021-05-17,Food purchase,Food & Drink,20.68,Expense
+2021-05-18,Food purchase,Food & Drink,38.41,Expense
+2021-05-18,Food purchase,Food & Drink,42.27,Expense
+2021-05-19,Food purchase,Food & Drink,36.92,Expense
+2021-05-19,Food purchase,Food & Drink,46.59,Expense
+2021-05-20,Food purchase,Food & Drink,46.49,Expense
+2021-05-21,Food purchase,Food & Drink,30.77,Expense
+2021-05-21,Shopping,Shopping,47.02,Expense
+2021-05-22,Food purchase,Food & Drink,14.67,Expense
+2021-05-23,Food purchase,Food & Drink,27.99,Expense
+2021-05-26,Food purchase,Food & Drink,45.81,Expense
+2021-05-27,Food purchase,Food & Drink,46.05,Expense
+2021-05-27,Entertainment,Entertainment,62.2,Expense
+2021-05-28,Shopping,Shopping,75.01,Expense
+2021-06-01,Monthly salary,Salary,3393.5,Income
+2021-06-01,Rent payment,Rent,1261.2,Expense
+2021-06-02,Food purchase,Food & Drink,35.35,Expense
+2021-06-07,Food purchase,Food & Drink,40.01,Expense
+2021-06-07,Shopping,Shopping,32.1,Expense
+2021-06-07,Entertainment,Entertainment,32.23,Expense
+2021-06-08,Shopping,Shopping,35.26,Expense
+2021-06-08,Entertainment,Entertainment,56.1,Expense
+2021-06-10,Utility bills,Utilities,190.11,Expense
+2021-06-12,Entertainment,Entertainment,47.53,Expense
+2021-06-13,Food purchase,Food & Drink,11.87,Expense
+2021-06-16,Food purchase,Food & Drink,44.53,Expense
+2021-06-20,Food purchase,Food & Drink,42.35,Expense
+2021-06-21,Food purchase,Food & Drink,39.97,Expense
+2021-06-21,Food purchase,Food & Drink,12.31,Expense
+2021-06-22,Food purchase,Food & Drink,38.97,Expense
+2021-06-22,Entertainment,Entertainment,58.12,Expense
+2021-06-22,Gym / health,Health & Fitness,47.24,Expense
+2021-06-23,Food purchase,Food & Drink,13.63,Expense
+2021-06-24,Food purchase,Food & Drink,24.22,Expense
+2021-06-24,Travel,Travel,365.31,Expense
+2021-06-25,Shopping,Shopping,96.44,Expense
+2021-06-26,Food purchase,Food & Drink,33.39,Expense
+2021-06-27,Food purchase,Food & Drink,14.53,Expense
+2021-07-01,Monthly salary,Salary,3481.37,Income
+2021-07-01,Rent payment,Rent,1264.8,Expense
+2021-07-02,Food purchase,Food & Drink,44.31,Expense
+2021-07-03,Food purchase,Food & Drink,37.01,Expense
+2021-07-04,Food purchase,Food & Drink,13.02,Expense
+2021-07-06,Food purchase,Food & Drink,36.4,Expense
+2021-07-09,Shopping,Shopping,111.88,Expense
+2021-07-10,Utility bills,Utilities,181.02,Expense
+2021-07-10,Food purchase,Food & Drink,24.02,Expense
+2021-07-10,Food purchase,Food & Drink,11.19,Expense
+2021-07-10,Entertainment,Entertainment,26.96,Expense
+2021-07-11,Food purchase,Food & Drink,28.87,Expense
+2021-07-12,Food purchase,Food & Drink,47.38,Expense
+2021-07-12,Food purchase,Food & Drink,31.75,Expense
+2021-07-13,Shopping,Shopping,75.04,Expense
+2021-07-13,Shopping,Shopping,152.94,Expense
+2021-07-20,Food purchase,Food & Drink,23.15,Expense
+2021-07-22,Food purchase,Food & Drink,15.59,Expense
+2021-07-22,Entertainment,Entertainment,29.31,Expense
+2021-07-23,Food purchase,Food & Drink,21.47,Expense
+2021-07-25,Food purchase,Food & Drink,17.46,Expense
+2021-07-26,Gym / health,Health & Fitness,48.77,Expense
+2021-07-27,Entertainment,Entertainment,41.46,Expense
+2021-07-28,Food purchase,Food & Drink,32.5,Expense
+2021-08-01,Monthly salary,Salary,3528.92,Income
+2021-08-01,Rent payment,Rent,1268.4,Expense
+2021-08-01,Food purchase,Food & Drink,31.34,Expense
+2021-08-03,Shopping,Shopping,62.92,Expense
+2021-08-05,Food purchase,Food & Drink,14.34,Expense
+2021-08-08,Food purchase,Food & Drink,39.87,Expense
+2021-08-08,Entertainment,Entertainment,30.72,Expense
+2021-08-09,Food purchase,Food & Drink,16.32,Expense
+2021-08-09,Food purchase,Food & Drink,29.54,Expense
+2021-08-10,Utility bills,Utilities,178.7,Expense
+2021-08-10,Food purchase,Food & Drink,42.92,Expense
+2021-08-13,Shopping,Shopping,153.45,Expense
+2021-08-15,Entertainment,Entertainment,18.28,Expense
+2021-08-16,Food purchase,Food & Drink,34.72,Expense
+2021-08-17,Food purchase,Food & Drink,26.79,Expense
+2021-08-17,Shopping,Shopping,89.44,Expense
+2021-08-18,Food purchase,Food & Drink,21.65,Expense
+2021-08-19,Food purchase,Food & Drink,19.5,Expense
+2021-08-19,Food purchase,Food & Drink,39.71,Expense
+2021-08-21,Food purchase,Food & Drink,32.42,Expense
+2021-08-21,Shopping,Shopping,36.92,Expense
+2021-08-22,Food purchase,Food & Drink,28.19,Expense
+2021-08-24,Gym / health,Health & Fitness,52.03,Expense
+2021-08-26,Food purchase,Food & Drink,17.42,Expense
+2021-08-27,Food purchase,Food & Drink,35.53,Expense
+2021-08-27,Shopping,Shopping,36.26,Expense
+2021-08-28,Food purchase,Food & Drink,40.71,Expense
+2021-09-01,Monthly salary,Salary,3562.95,Income
+2021-09-01,Rent payment,Rent,1272.0,Expense
+2021-09-01,Entertainment,Entertainment,16.34,Expense
+2021-09-02,Entertainment,Entertainment,22.49,Expense
+2021-09-06,Food purchase,Food & Drink,25.22,Expense
+2021-09-07,Food purchase,Food & Drink,10.66,Expense
+2021-09-07,Food purchase,Food & Drink,19.6,Expense
+2021-09-08,Food purchase,Food & Drink,22.96,Expense
+2021-09-10,Utility bills,Utilities,147.29,Expense
+2021-09-10,Food purchase,Food & Drink,28.4,Expense
+2021-09-10,Shopping,Shopping,37.98,Expense
+2021-09-12,Food purchase,Food & Drink,14.76,Expense
+2021-09-12,Food purchase,Food & Drink,10.65,Expense
+2021-09-13,Food purchase,Food & Drink,21.81,Expense
+2021-09-13,Shopping,Shopping,50.94,Expense
+2021-09-14,Food purchase,Food & Drink,26.6,Expense
+2021-09-14,Shopping,Shopping,122.31,Expense
+2021-09-16,Food purchase,Food & Drink,41.81,Expense
+2021-09-20,Shopping,Shopping,60.83,Expense
+2021-09-21,Shopping,Shopping,150.14,Expense
+2021-09-22,Food purchase,Food & Drink,20.26,Expense
+2021-09-23,Gym / health,Health & Fitness,37.66,Expense
+2021-09-25,Food purchase,Food & Drink,29.45,Expense
+2021-09-26,Entertainment,Entertainment,24.88,Expense
+2021-10-01,Monthly salary,Salary,3365.16,Income
+2021-10-01,Rent payment,Rent,1275.6,Expense
+2021-10-01,Food purchase,Food & Drink,33.66,Expense
+2021-10-01,Entertainment,Entertainment,32.52,Expense
+2021-10-01,Entertainment,Entertainment,50.63,Expense
+2021-10-03,Food purchase,Food & Drink,32.59,Expense
+2021-10-05,Food purchase,Food & Drink,42.46,Expense
+2021-10-08,Food purchase,Food & Drink,27.54,Expense
+2021-10-09,Food purchase,Food & Drink,44.81,Expense
+2021-10-10,Utility bills,Utilities,171.47,Expense
+2021-10-11,Entertainment,Entertainment,23.86,Expense
+2021-10-12,Shopping,Shopping,41.85,Expense
+2021-10-13,Food purchase,Food & Drink,39.39,Expense
+2021-10-14,Food purchase,Food & Drink,42.38,Expense
+2021-10-15,Shopping,Shopping,72.41,Expense
+2021-10-16,Food purchase,Food & Drink,42.23,Expense
+2021-10-17,Food purchase,Food & Drink,24.08,Expense
+2021-10-17,Shopping,Shopping,59.49,Expense
+2021-10-20,Gym / health,Health & Fitness,48.75,Expense
+2021-10-21,Food purchase,Food & Drink,22.48,Expense
+2021-10-23,Food purchase,Food & Drink,40.36,Expense
+2021-10-24,Entertainment,Entertainment,51.27,Expense
+2021-10-28,Food purchase,Food & Drink,47.26,Expense
+2021-11-01,Monthly salary,Salary,3515.31,Income
+2021-11-01,Rent payment,Rent,1279.2,Expense
+2021-11-02,Shopping,Shopping,98.5,Expense
+2021-11-04,Food purchase,Food & Drink,16.02,Expense
+2021-11-04,Food purchase,Food & Drink,10.81,Expense
+2021-11-05,Food purchase,Food & Drink,20.85,Expense
+2021-11-08,Shopping,Shopping,164.46,Expense
+2021-11-10,Utility bills,Utilities,176.11,Expense
+2021-11-12,Entertainment,Entertainment,48.5,Expense
+2021-11-13,Food purchase,Food & Drink,21.66,Expense
+2021-11-15,Entertainment,Entertainment,43.19,Expense
+2021-11-16,Food purchase,Food & Drink,32.47,Expense
+2021-11-17,Food purchase,Food & Drink,43.51,Expense
+2021-11-17,Food purchase,Food & Drink,35.42,Expense
+2021-11-17,Shopping,Shopping,230.03,Expense
+2021-11-18,Food purchase,Food & Drink,12.54,Expense
+2021-11-19,Food purchase,Food & Drink,17.11,Expense
+2021-11-20,Food purchase,Food & Drink,29.59,Expense
+2021-11-21,Entertainment,Entertainment,52.37,Expense
+2021-11-21,Gym / health,Health & Fitness,54.33,Expense
+2021-11-24,Shopping,Shopping,54.88,Expense
+2021-11-24,Shopping,Shopping,176.18,Expense
+2021-11-26,Food purchase,Food & Drink,30.67,Expense
+2021-11-28,Food purchase,Food & Drink,11.28,Expense
+2021-11-28,Food purchase,Food & Drink,15.4,Expense
+2021-12-01,Monthly salary,Salary,3513.03,Income
+2021-12-01,Rent payment,Rent,1282.8,Expense
+2021-12-01,Food purchase,Food & Drink,30.15,Expense
+2021-12-01,Travel,Travel,463.78,Expense
+2021-12-03,Food purchase,Food & Drink,25.47,Expense
+2021-12-05,Food purchase,Food & Drink,16.28,Expense
+2021-12-05,Food purchase,Food & Drink,42.83,Expense
+2021-12-08,Food purchase,Food & Drink,18.16,Expense
+2021-12-10,Utility bills,Utilities,157.93,Expense
+2021-12-10,Entertainment,Entertainment,43.98,Expense
+2021-12-11,Entertainment,Entertainment,50.64,Expense
+2021-12-12,Food purchase,Food & Drink,38.44,Expense
+2021-12-13,Shopping,Shopping,56.06,Expense
+2021-12-15,Food purchase,Food & Drink,38.05,Expense
+2021-12-15,Food purchase,Food & Drink,32.01,Expense
+2021-12-18,Gym / health,Health & Fitness,53.94,Expense
+2021-12-20,Food purchase,Food & Drink,46.67,Expense
+2021-12-21,Food purchase,Food & Drink,24.87,Expense
+2021-12-21,Shopping,Shopping,252.3,Expense
+2021-12-22,Food purchase,Food & Drink,14.6,Expense
+2021-12-23,Food purchase,Food & Drink,25.95,Expense
+2021-12-23,Shopping,Shopping,93.26,Expense
+2021-12-25,Food purchase,Food & Drink,43.55,Expense
+2021-12-25,Shopping,Shopping,71.81,Expense
+2021-12-25,Entertainment,Entertainment,31.39,Expense
+2021-12-26,Food purchase,Food & Drink,28.27,Expense
+2021-12-26,Shopping,Shopping,228.97,Expense
+2021-12-27,Food purchase,Food & Drink,43.98,Expense
+2021-12-27,Entertainment,Entertainment,35.02,Expense
+2021-12-28,Food purchase,Food & Drink,18.63,Expense
+2022-01-01,Monthly salary,Salary,3470.61,Income
+2022-01-01,Rent payment,Rent,1286.4,Expense
+2022-01-01,Food purchase,Food & Drink,19.86,Expense
+2022-01-01,Food purchase,Food & Drink,46.71,Expense
+2022-01-02,Food purchase,Food & Drink,20.45,Expense
+2022-01-03,Entertainment,Entertainment,30.77,Expense
+2022-01-05,Food purchase,Food & Drink,23.46,Expense
+2022-01-06,Food purchase,Food & Drink,30.31,Expense
+2022-01-07,Shopping,Shopping,70.08,Expense
+2022-01-07,Gym / health,Health & Fitness,37.36,Expense
+2022-01-08,Shopping,Shopping,130.54,Expense
+2022-01-09,Shopping,Shopping,148.15,Expense
+2022-01-10,Utility bills,Utilities,171.7,Expense
+2022-01-10,Food purchase,Food & Drink,25.51,Expense
+2022-01-10,Food purchase,Food & Drink,36.4,Expense
+2022-01-11,Food purchase,Food & Drink,15.64,Expense
+2022-01-14,Food purchase,Food & Drink,43.78,Expense
+2022-01-14,Food purchase,Food & Drink,17.69,Expense
+2022-01-14,Food purchase,Food & Drink,12.41,Expense
+2022-01-14,Food purchase,Food & Drink,35.2,Expense
+2022-01-17,Entertainment,Entertainment,22.73,Expense
+2022-01-19,Food purchase,Food & Drink,14.87,Expense
+2022-01-22,Food purchase,Food & Drink,21.15,Expense
+2022-01-25,Shopping,Shopping,158.81,Expense
+2022-01-27,Food purchase,Food & Drink,14.43,Expense
+2022-01-28,Entertainment,Entertainment,62.05,Expense
+2022-02-01,Monthly salary,Salary,3397.76,Income
+2022-02-01,Rent payment,Rent,1290.0,Expense
+2022-02-02,Food purchase,Food & Drink,46.18,Expense
+2022-02-02,Entertainment,Entertainment,59.08,Expense
+2022-02-05,Food purchase,Food & Drink,32.73,Expense
+2022-02-05,Food purchase,Food & Drink,17.5,Expense
+2022-02-06,Food purchase,Food & Drink,15.29,Expense
+2022-02-07,Food purchase,Food & Drink,14.53,Expense
+2022-02-07,Entertainment,Entertainment,23.93,Expense
+2022-02-10,Utility bills,Utilities,151.25,Expense
+2022-02-10,Entertainment,Entertainment,41.8,Expense
+2022-02-12,Food purchase,Food & Drink,16.97,Expense
+2022-02-12,Food purchase,Food & Drink,39.81,Expense
+2022-02-13,Food purchase,Food & Drink,42.8,Expense
+2022-02-13,Shopping,Shopping,63.89,Expense
+2022-02-15,Food purchase,Food & Drink,21.89,Expense
+2022-02-16,Food purchase,Food & Drink,20.28,Expense
+2022-02-20,Shopping,Shopping,145.07,Expense
+2022-02-21,Food purchase,Food & Drink,24.72,Expense
+2022-02-21,Entertainment,Entertainment,27.97,Expense
+2022-02-24,Food purchase,Food & Drink,39.35,Expense
+2022-02-24,Food purchase,Food & Drink,26.31,Expense
+2022-02-25,Shopping,Shopping,142.07,Expense
+2022-02-26,Food purchase,Food & Drink,20.7,Expense
+2022-02-27,Gym / health,Health & Fitness,74.03,Expense
+2022-03-01,Monthly salary,Salary,3490.03,Income
+2022-03-01,Rent payment,Rent,1293.6,Expense
+2022-03-02,Gym / health,Health & Fitness,65.9,Expense
+2022-03-03,Food purchase,Food & Drink,25.89,Expense
+2022-03-04,Shopping,Shopping,128.28,Expense
+2022-03-05,Food purchase,Food & Drink,31.7,Expense
+2022-03-05,Food purchase,Food & Drink,18.62,Expense
+2022-03-05,Food purchase,Food & Drink,11.91,Expense
+2022-03-05,Food purchase,Food & Drink,22.91,Expense
+2022-03-06,Food purchase,Food & Drink,28.97,Expense
+2022-03-08,Food purchase,Food & Drink,15.27,Expense
+2022-03-10,Utility bills,Utilities,184.29,Expense
+2022-03-10,Entertainment,Entertainment,32.78,Expense
+2022-03-13,Food purchase,Food & Drink,15.52,Expense
+2022-03-14,Food purchase,Food & Drink,30.85,Expense
+2022-03-15,Food purchase,Food & Drink,31.02,Expense
+2022-03-19,Food purchase,Food & Drink,48.08,Expense
+2022-03-20,Entertainment,Entertainment,18.6,Expense
+2022-03-23,Shopping,Shopping,92.98,Expense
+2022-03-24,Food purchase,Food & Drink,15.75,Expense
+2022-03-24,Shopping,Shopping,151.44,Expense
+2022-03-26,Food purchase,Food & Drink,33.72,Expense
+2022-03-27,Food purchase,Food & Drink,46.74,Expense
+2022-04-01,Monthly salary,Salary,3499.88,Income
+2022-04-01,Rent payment,Rent,1297.2,Expense
+2022-04-03,Shopping,Shopping,142.17,Expense
+2022-04-04,Food purchase,Food & Drink,34.73,Expense
+2022-04-06,Food purchase,Food & Drink,27.38,Expense
+2022-04-08,Food purchase,Food & Drink,13.16,Expense
+2022-04-08,Food purchase,Food & Drink,28.15,Expense
+2022-04-09,Food purchase,Food & Drink,10.9,Expense
+2022-04-10,Utility bills,Utilities,167.05,Expense
+2022-04-12,Food purchase,Food & Drink,22.89,Expense
+2022-04-12,Food purchase,Food & Drink,28.26,Expense
+2022-04-13,Shopping,Shopping,129.67,Expense
+2022-04-14,Food purchase,Food & Drink,45.69,Expense
+2022-04-15,Food purchase,Food & Drink,17.52,Expense
+2022-04-17,Food purchase,Food & Drink,46.76,Expense
+2022-04-18,Food purchase,Food & Drink,48.39,Expense
+2022-04-19,Food purchase,Food & Drink,28.7,Expense
+2022-04-19,Shopping,Shopping,37.65,Expense
+2022-04-19,Gym / health,Health & Fitness,83.64,Expense
+2022-04-21,Food purchase,Food & Drink,35.78,Expense
+2022-04-22,Entertainment,Entertainment,30.93,Expense
+2022-04-23,Food purchase,Food & Drink,16.57,Expense
+2022-04-24,Food purchase,Food & Drink,45.76,Expense
+2022-04-28,Shopping,Shopping,148.2,Expense
+2022-04-28,Entertainment,Entertainment,42.07,Expense
+2022-05-01,Monthly salary,Salary,3607.66,Income
+2022-05-01,Rent payment,Rent,1300.8,Expense
+2022-05-03,Food purchase,Food & Drink,35.71,Expense
+2022-05-04,Shopping,Shopping,50.56,Expense
+2022-05-05,Food purchase,Food & Drink,30.15,Expense
+2022-05-05,Shopping,Shopping,68.31,Expense
+2022-05-06,Food purchase,Food & Drink,43.49,Expense
+2022-05-06,Entertainment,Entertainment,42.7,Expense
+2022-05-07,Shopping,Shopping,119.39,Expense
+2022-05-08,Shopping,Shopping,120.29,Expense
+2022-05-08,Shopping,Shopping,150.94,Expense
+2022-05-08,Gym / health,Health & Fitness,49.89,Expense
+2022-05-10,Utility bills,Utilities,178.38,Expense
+2022-05-10,Food purchase,Food & Drink,35.39,Expense
+2022-05-12,Food purchase,Food & Drink,32.16,Expense
+2022-05-12,Food purchase,Food & Drink,23.83,Expense
+2022-05-12,Food purchase,Food & Drink,15.61,Expense
+2022-05-16,Entertainment,Entertainment,62.74,Expense
+2022-05-19,Food purchase,Food & Drink,23.23,Expense
+2022-05-20,Food purchase,Food & Drink,27.54,Expense
+2022-05-20,Entertainment,Entertainment,46.02,Expense
+2022-05-21,Food purchase,Food & Drink,45.25,Expense
+2022-05-21,Food purchase,Food & Drink,11.59,Expense
+2022-05-21,Entertainment,Entertainment,46.77,Expense
+2022-05-23,Food purchase,Food & Drink,40.36,Expense
+2022-05-24,Food purchase,Food & Drink,36.16,Expense
+2022-06-01,Monthly salary,Salary,3571.26,Income
+2022-06-01,Rent payment,Rent,1304.4,Expense
+2022-06-01,Gym / health,Health & Fitness,75.95,Expense
+2022-06-04,Travel,Travel,254.99,Expense
+2022-06-07,Food purchase,Food & Drink,29.15,Expense
+2022-06-09,Shopping,Shopping,109.04,Expense
+2022-06-10,Utility bills,Utilities,192.66,Expense
+2022-06-10,Food purchase,Food & Drink,31.59,Expense
+2022-06-10,Food purchase,Food & Drink,29.51,Expense
+2022-06-11,Food purchase,Food & Drink,46.48,Expense
+2022-06-11,Shopping,Shopping,61.16,Expense
+2022-06-11,Entertainment,Entertainment,32.75,Expense
+2022-06-12,Food purchase,Food & Drink,34.09,Expense
+2022-06-12,Food purchase,Food & Drink,46.02,Expense
+2022-06-13,Food purchase,Food & Drink,43.36,Expense
+2022-06-13,Food purchase,Food & Drink,23.58,Expense
+2022-06-13,Shopping,Shopping,116.72,Expense
+2022-06-16,Food purchase,Food & Drink,44.16,Expense
+2022-06-18,Food purchase,Food & Drink,20.16,Expense
+2022-06-18,Shopping,Shopping,63.95,Expense
+2022-06-18,Shopping,Shopping,66.24,Expense
+2022-06-19,Entertainment,Entertainment,58.4,Expense
+2022-06-20,Food purchase,Food & Drink,11.75,Expense
+2022-06-23,Entertainment,Entertainment,24.51,Expense
+2022-06-26,Food purchase,Food & Drink,42.95,Expense
+2022-06-27,Food purchase,Food & Drink,39.21,Expense
+2022-06-28,Food purchase,Food & Drink,39.96,Expense
+2022-07-01,Monthly salary,Salary,3488.19,Income
+2022-07-01,Rent payment,Rent,1308.0,Expense
+2022-07-02,Gym / health,Health & Fitness,51.96,Expense
+2022-07-04,Food purchase,Food & Drink,49.0,Expense
+2022-07-04,Food purchase,Food & Drink,21.22,Expense
+2022-07-05,Food purchase,Food & Drink,34.54,Expense
+2022-07-06,Entertainment,Entertainment,49.32,Expense
+2022-07-10,Utility bills,Utilities,177.37,Expense
+2022-07-11,Food purchase,Food & Drink,18.25,Expense
+2022-07-13,Entertainment,Entertainment,37.19,Expense
+2022-07-14,Food purchase,Food & Drink,36.21,Expense
+2022-07-15,Food purchase,Food & Drink,30.0,Expense
+2022-07-15,Shopping,Shopping,45.15,Expense
+2022-07-16,Food purchase,Food & Drink,37.08,Expense
+2022-07-19,Food purchase,Food & Drink,49.03,Expense
+2022-07-20,Food purchase,Food & Drink,17.63,Expense
+2022-07-20,Shopping,Shopping,160.45,Expense
+2022-07-21,Shopping,Shopping,74.34,Expense
+2022-07-23,Food purchase,Food & Drink,48.75,Expense
+2022-07-24,Food purchase,Food & Drink,27.06,Expense
+2022-07-25,Food purchase,Food & Drink,48.32,Expense
+2022-07-25,Food purchase,Food & Drink,15.17,Expense
+2022-07-27,Food purchase,Food & Drink,27.03,Expense
+2022-07-27,Food purchase,Food & Drink,13.56,Expense
+2022-07-27,Food purchase,Food & Drink,41.07,Expense
+2022-08-01,Monthly salary,Salary,3542.04,Income
+2022-08-01,Rent payment,Rent,1311.6,Expense
+2022-08-01,Food purchase,Food & Drink,40.56,Expense
+2022-08-01,Food purchase,Food & Drink,42.42,Expense
+2022-08-03,Food purchase,Food & Drink,35.88,Expense
+2022-08-05,Food purchase,Food & Drink,45.09,Expense
+2022-08-05,Food purchase,Food & Drink,43.86,Expense
+2022-08-06,Shopping,Shopping,131.19,Expense
+2022-08-06,Gym / health,Health & Fitness,39.29,Expense
+2022-08-07,Food purchase,Food & Drink,27.62,Expense
+2022-08-08,Food purchase,Food & Drink,31.55,Expense
+2022-08-09,Food purchase,Food & Drink,13.51,Expense
+2022-08-10,Utility bills,Utilities,175.01,Expense
+2022-08-10,Food purchase,Food & Drink,41.59,Expense
+2022-08-10,Food purchase,Food & Drink,16.55,Expense
+2022-08-12,Food purchase,Food & Drink,39.58,Expense
+2022-08-13,Shopping,Shopping,44.96,Expense
+2022-08-14,Food purchase,Food & Drink,16.44,Expense
+2022-08-14,Entertainment,Entertainment,27.18,Expense
+2022-08-15,Food purchase,Food & Drink,12.95,Expense
+2022-08-16,Food purchase,Food & Drink,14.61,Expense
+2022-08-16,Shopping,Shopping,66.56,Expense
+2022-08-18,Entertainment,Entertainment,53.36,Expense
+2022-08-21,Shopping,Shopping,131.47,Expense
+2022-08-21,Entertainment,Entertainment,34.49,Expense
+2022-08-23,Food purchase,Food & Drink,26.87,Expense
+2022-08-23,Shopping,Shopping,84.53,Expense
+2022-08-25,Food purchase,Food & Drink,16.8,Expense
+2022-09-01,Monthly salary,Salary,3528.39,Income
+2022-09-01,Rent payment,Rent,1315.2,Expense
+2022-09-02,Food purchase,Food & Drink,48.95,Expense
+2022-09-03,Entertainment,Entertainment,44.12,Expense
+2022-09-05,Food purchase,Food & Drink,42.53,Expense
+2022-09-06,Food purchase,Food & Drink,48.38,Expense
+2022-09-06,Food purchase,Food & Drink,36.13,Expense
+2022-09-09,Food purchase,Food & Drink,32.69,Expense
+2022-09-10,Utility bills,Utilities,159.79,Expense
+2022-09-11,Shopping,Shopping,36.38,Expense
+2022-09-12,Food purchase,Food & Drink,16.22,Expense
+2022-09-12,Entertainment,Entertainment,53.82,Expense
+2022-09-13,Food purchase,Food & Drink,19.43,Expense
+2022-09-17,Shopping,Shopping,67.1,Expense
+2022-09-19,Food purchase,Food & Drink,26.03,Expense
+2022-09-20,Shopping,Shopping,39.38,Expense
+2022-09-21,Food purchase,Food & Drink,42.74,Expense
+2022-09-24,Gym / health,Health & Fitness,54.0,Expense
+2022-09-25,Food purchase,Food & Drink,44.44,Expense
+2022-09-27,Food purchase,Food & Drink,39.14,Expense
+2022-09-27,Shopping,Shopping,96.82,Expense
+2022-09-28,Food purchase,Food & Drink,28.17,Expense
+2022-10-01,Monthly salary,Salary,3521.97,Income
+2022-10-01,Rent payment,Rent,1318.8,Expense
+2022-10-01,Food purchase,Food & Drink,45.4,Expense
+2022-10-02,Entertainment,Entertainment,29.58,Expense
+2022-10-03,Shopping,Shopping,88.72,Expense
+2022-10-05,Food purchase,Food & Drink,29.07,Expense
+2022-10-05,Shopping,Shopping,146.42,Expense
+2022-10-06,Food purchase,Food & Drink,35.85,Expense
+2022-10-06,Shopping,Shopping,80.55,Expense
+2022-10-07,Food purchase,Food & Drink,18.51,Expense
+2022-10-07,Entertainment,Entertainment,34.16,Expense
+2022-10-09,Food purchase,Food & Drink,32.69,Expense
+2022-10-09,Food purchase,Food & Drink,19.23,Expense
+2022-10-10,Utility bills,Utilities,169.86,Expense
+2022-10-10,Food purchase,Food & Drink,33.52,Expense
+2022-10-14,Food purchase,Food & Drink,13.28,Expense
+2022-10-15,Shopping,Shopping,50.73,Expense
+2022-10-18,Food purchase,Food & Drink,13.53,Expense
+2022-10-19,Food purchase,Food & Drink,11.03,Expense
+2022-10-22,Food purchase,Food & Drink,45.23,Expense
+2022-10-24,Food purchase,Food & Drink,46.98,Expense
+2022-10-25,Shopping,Shopping,60.27,Expense
+2022-10-27,Gym / health,Health & Fitness,44.26,Expense
+2022-11-01,Monthly salary,Salary,3488.84,Income
+2022-11-01,Rent payment,Rent,1322.4,Expense
+2022-11-02,Food purchase,Food & Drink,47.61,Expense
+2022-11-03,Food purchase,Food & Drink,15.47,Expense
+2022-11-05,Food purchase,Food & Drink,12.72,Expense
+2022-11-06,Shopping,Shopping,236.16,Expense
+2022-11-07,Shopping,Shopping,74.75,Expense
+2022-11-10,Utility bills,Utilities,156.74,Expense
+2022-11-10,Food purchase,Food & Drink,33.27,Expense
+2022-11-10,Food purchase,Food & Drink,30.06,Expense
+2022-11-12,Gym / health,Health & Fitness,67.95,Expense
+2022-11-13,Food purchase,Food & Drink,15.72,Expense
+2022-11-14,Food purchase,Food & Drink,48.47,Expense
+2022-11-17,Shopping,Shopping,120.83,Expense
+2022-11-17,Entertainment,Entertainment,34.32,Expense
+2022-11-18,Food purchase,Food & Drink,43.9,Expense
+2022-11-19,Entertainment,Entertainment,37.93,Expense
+2022-11-20,Food purchase,Food & Drink,15.16,Expense
+2022-11-22,Food purchase,Food & Drink,31.31,Expense
+2022-11-23,Food purchase,Food & Drink,48.77,Expense
+2022-11-23,Shopping,Shopping,79.99,Expense
+2022-11-26,Food purchase,Food & Drink,17.59,Expense
+2022-11-27,Food purchase,Food & Drink,42.64,Expense
+2022-11-27,Food purchase,Food & Drink,26.35,Expense
+2022-11-28,Food purchase,Food & Drink,26.5,Expense
+2022-12-01,Monthly salary,Salary,3475.27,Income
+2022-12-01,Rent payment,Rent,1326.0,Expense
+2022-12-03,Shopping,Shopping,175.88,Expense
+2022-12-05,Food purchase,Food & Drink,26.1,Expense
+2022-12-05,Gym / health,Health & Fitness,60.58,Expense
+2022-12-06,Food purchase,Food & Drink,36.92,Expense
+2022-12-07,Food purchase,Food & Drink,40.27,Expense
+2022-12-08,Food purchase,Food & Drink,33.01,Expense
+2022-12-08,Food purchase,Food & Drink,46.92,Expense
+2022-12-09,Food purchase,Food & Drink,32.49,Expense
+2022-12-09,Food purchase,Food & Drink,39.02,Expense
+2022-12-10,Utility bills,Utilities,144.06,Expense
+2022-12-10,Food purchase,Food & Drink,14.71,Expense
+2022-12-11,Food purchase,Food & Drink,23.78,Expense
+2022-12-13,Food purchase,Food & Drink,28.91,Expense
+2022-12-15,Food purchase,Food & Drink,43.03,Expense
+2022-12-16,Entertainment,Entertainment,53.54,Expense
+2022-12-17,Food purchase,Food & Drink,13.08,Expense
+2022-12-18,Shopping,Shopping,197.4,Expense
+2022-12-19,Food purchase,Food & Drink,23.45,Expense
+2022-12-24,Travel,Travel,349.67,Expense
+2022-12-25,Food purchase,Food & Drink,32.81,Expense
+2022-12-26,Shopping,Shopping,54.02,Expense
+2022-12-26,Entertainment,Entertainment,17.89,Expense
+2022-12-27,Shopping,Shopping,136.31,Expense
+2022-12-28,Food purchase,Food & Drink,25.69,Expense
+2023-01-01,Monthly salary,Salary,3503.63,Income
+2023-01-01,Rent payment,Rent,1329.6,Expense
+2023-01-01,Entertainment,Entertainment,42.57,Expense
+2023-01-02,Shopping,Shopping,73.63,Expense
+2023-01-04,Shopping,Shopping,138.91,Expense
+2023-01-04,Shopping,Shopping,144.62,Expense
+2023-01-05,Food purchase,Food & Drink,30.34,Expense
+2023-01-07,Food purchase,Food & Drink,48.52,Expense
+2023-01-08,Shopping,Shopping,149.49,Expense
+2023-01-10,Utility bills,Utilities,169.21,Expense
+2023-01-10,Food purchase,Food & Drink,45.16,Expense
+2023-01-11,Food purchase,Food & Drink,21.56,Expense
+2023-01-11,Food purchase,Food & Drink,29.76,Expense
+2023-01-13,Gym / health,Health & Fitness,42.29,Expense
+2023-01-15,Entertainment,Entertainment,51.03,Expense
+2023-01-16,Food purchase,Food & Drink,48.45,Expense
+2023-01-18,Food purchase,Food & Drink,34.63,Expense
+2023-01-19,Food purchase,Food & Drink,41.13,Expense
+2023-01-23,Food purchase,Food & Drink,18.36,Expense
+2023-01-23,Food purchase,Food & Drink,32.97,Expense
+2023-01-24,Food purchase,Food & Drink,34.13,Expense
+2023-01-25,Food purchase,Food & Drink,15.0,Expense
+2023-01-27,Food purchase,Food & Drink,25.6,Expense
+2023-01-27,Food purchase,Food & Drink,27.28,Expense
+2023-01-28,Food purchase,Food & Drink,32.99,Expense
+2023-01-28,Food purchase,Food & Drink,27.56,Expense
+2023-02-01,Monthly salary,Salary,3466.35,Income
+2023-02-01,Rent payment,Rent,1333.2,Expense
+2023-02-02,Shopping,Shopping,127.43,Expense
+2023-02-03,Food purchase,Food & Drink,26.86,Expense
+2023-02-04,Food purchase,Food & Drink,24.49,Expense
+2023-02-04,Entertainment,Entertainment,58.4,Expense
+2023-02-05,Entertainment,Entertainment,62.45,Expense
+2023-02-06,Food purchase,Food & Drink,47.95,Expense
+2023-02-06,Food purchase,Food & Drink,49.74,Expense
+2023-02-07,Food purchase,Food & Drink,49.0,Expense
+2023-02-09,Shopping,Shopping,39.34,Expense
+2023-02-09,Shopping,Shopping,144.98,Expense
+2023-02-10,Utility bills,Utilities,166.38,Expense
+2023-02-11,Food purchase,Food & Drink,27.87,Expense
+2023-02-13,Food purchase,Food & Drink,19.44,Expense
+2023-02-13,Food purchase,Food & Drink,18.44,Expense
+2023-02-13,Food purchase,Food & Drink,12.51,Expense
+2023-02-15,Food purchase,Food & Drink,48.39,Expense
+2023-02-16,Shopping,Shopping,153.72,Expense
+2023-02-17,Food purchase,Food & Drink,31.42,Expense
+2023-02-17,Food purchase,Food & Drink,44.99,Expense
+2023-02-18,Food purchase,Food & Drink,12.67,Expense
+2023-02-19,Food purchase,Food & Drink,35.77,Expense
+2023-02-23,Food purchase,Food & Drink,14.25,Expense
+2023-02-25,Gym / health,Health & Fitness,55.4,Expense
+2023-02-26,Entertainment,Entertainment,19.66,Expense
+2023-02-27,Entertainment,Entertainment,43.41,Expense
+2023-03-01,Monthly salary,Salary,3477.33,Income
+2023-03-01,Rent payment,Rent,1336.8,Expense
+2023-03-04,Food purchase,Food & Drink,43.98,Expense
+2023-03-04,Food purchase,Food & Drink,32.42,Expense
+2023-03-05,Food purchase,Food & Drink,23.25,Expense
+2023-03-05,Entertainment,Entertainment,65.62,Expense
+2023-03-06,Shopping,Shopping,45.42,Expense
+2023-03-07,Gym / health,Health & Fitness,85.57,Expense
+2023-03-09,Food purchase,Food & Drink,14.82,Expense
+2023-03-09,Entertainment,Entertainment,27.03,Expense
+2023-03-10,Utility bills,Utilities,178.1,Expense
+2023-03-11,Food purchase,Food & Drink,46.19,Expense
+2023-03-11,Shopping,Shopping,81.76,Expense
+2023-03-11,Shopping,Shopping,43.77,Expense
+2023-03-13,Food purchase,Food & Drink,29.97,Expense
+2023-03-15,Food purchase,Food & Drink,48.74,Expense
+2023-03-16,Food purchase,Food & Drink,49.03,Expense
+2023-03-16,Shopping,Shopping,93.05,Expense
+2023-03-18,Food purchase,Food & Drink,42.17,Expense
+2023-03-18,Entertainment,Entertainment,18.47,Expense
+2023-03-19,Food purchase,Food & Drink,38.74,Expense
+2023-03-20,Food purchase,Food & Drink,28.94,Expense
+2023-03-22,Shopping,Shopping,157.83,Expense
+2023-03-23,Entertainment,Entertainment,42.56,Expense
+2023-03-25,Food purchase,Food & Drink,43.5,Expense
+2023-03-28,Food purchase,Food & Drink,18.52,Expense
+2023-03-28,Food purchase,Food & Drink,47.92,Expense
+2023-04-01,Monthly salary,Salary,3415.41,Income
+2023-04-01,Rent payment,Rent,1340.4,Expense
+2023-04-02,Food purchase,Food & Drink,17.18,Expense
+2023-04-02,Food purchase,Food & Drink,33.4,Expense
+2023-04-03,Food purchase,Food & Drink,28.29,Expense
+2023-04-04,Food purchase,Food & Drink,20.0,Expense
+2023-04-04,Food purchase,Food & Drink,18.32,Expense
+2023-04-05,Shopping,Shopping,64.16,Expense
+2023-04-05,Entertainment,Entertainment,63.84,Expense
+2023-04-06,Food purchase,Food & Drink,35.32,Expense
+2023-04-06,Entertainment,Entertainment,41.77,Expense
+2023-04-09,Shopping,Shopping,123.7,Expense
+2023-04-10,Utility bills,Utilities,181.74,Expense
+2023-04-11,Food purchase,Food & Drink,32.17,Expense
+2023-04-13,Shopping,Shopping,130.27,Expense
+2023-04-15,Entertainment,Entertainment,42.3,Expense
+2023-04-15,Gym / health,Health & Fitness,57.9,Expense
+2023-04-18,Food purchase,Food & Drink,25.96,Expense
+2023-04-18,Shopping,Shopping,121.06,Expense
+2023-04-19,Food purchase,Food & Drink,48.27,Expense
+2023-04-22,Entertainment,Entertainment,22.15,Expense
+2023-04-23,Food purchase,Food & Drink,42.47,Expense
+2023-04-25,Food purchase,Food & Drink,24.77,Expense
+2023-04-26,Food purchase,Food & Drink,35.64,Expense
+2023-04-27,Food purchase,Food & Drink,18.8,Expense
+2023-04-27,Food purchase,Food & Drink,41.3,Expense
+2023-05-01,Monthly salary,Salary,3322.66,Income
+2023-05-01,Rent payment,Rent,1344.0,Expense
+2023-05-01,Food purchase,Food & Drink,46.35,Expense
+2023-05-02,Food purchase,Food & Drink,20.14,Expense
+2023-05-02,Food purchase,Food & Drink,36.61,Expense
+2023-05-06,Food purchase,Food & Drink,35.94,Expense
+2023-05-10,Utility bills,Utilities,153.03,Expense
+2023-05-11,Gym / health,Health & Fitness,75.45,Expense
+2023-05-13,Food purchase,Food & Drink,37.54,Expense
+2023-05-13,Entertainment,Entertainment,27.66,Expense
+2023-05-14,Food purchase,Food & Drink,27.73,Expense
+2023-05-14,Food purchase,Food & Drink,29.84,Expense
+2023-05-17,Entertainment,Entertainment,23.41,Expense
+2023-05-18,Food purchase,Food & Drink,49.67,Expense
+2023-05-18,Shopping,Shopping,101.57,Expense
+2023-05-21,Food purchase,Food & Drink,13.19,Expense
+2023-05-21,Food purchase,Food & Drink,43.43,Expense
+2023-05-21,Food purchase,Food & Drink,27.98,Expense
+2023-05-21,Entertainment,Entertainment,26.81,Expense
+2023-05-22,Food purchase,Food & Drink,36.21,Expense
+2023-05-23,Shopping,Shopping,132.6,Expense
+2023-05-24,Food purchase,Food & Drink,24.83,Expense
+2023-05-27,Shopping,Shopping,83.45,Expense
+2023-05-27,Shopping,Shopping,90.73,Expense
+2023-05-28,Food purchase,Food & Drink,34.44,Expense
+2023-06-01,Monthly salary,Salary,3488.55,Income
+2023-06-01,Rent payment,Rent,1347.6,Expense
+2023-06-02,Food purchase,Food & Drink,41.97,Expense
+2023-06-04,Food purchase,Food & Drink,17.3,Expense
+2023-06-04,Food purchase,Food & Drink,38.94,Expense
+2023-06-04,Gym / health,Health & Fitness,50.7,Expense
+2023-06-05,Food purchase,Food & Drink,30.03,Expense
+2023-06-05,Food purchase,Food & Drink,23.35,Expense
+2023-06-05,Food purchase,Food & Drink,30.14,Expense
+2023-06-06,Food purchase,Food & Drink,32.04,Expense
+2023-06-06,Food purchase,Food & Drink,41.12,Expense
+2023-06-06,Shopping,Shopping,144.27,Expense
+2023-06-08,Food purchase,Food & Drink,22.68,Expense
+2023-06-10,Utility bills,Utilities,194.57,Expense
+2023-06-10,Shopping,Shopping,57.46,Expense
+2023-06-10,Shopping,Shopping,66.16,Expense
+2023-06-11,Food purchase,Food & Drink,32.86,Expense
+2023-06-11,Shopping,Shopping,96.69,Expense
+2023-06-11,Entertainment,Entertainment,39.02,Expense
+2023-06-13,Shopping,Shopping,66.13,Expense
+2023-06-16,Food purchase,Food & Drink,48.81,Expense
+2023-06-17,Food purchase,Food & Drink,43.27,Expense
+2023-06-22,Entertainment,Entertainment,30.63,Expense
+2023-06-23,Food purchase,Food & Drink,21.98,Expense
+2023-06-24,Food purchase,Food & Drink,25.29,Expense
+2023-06-25,Food purchase,Food & Drink,39.06,Expense
+2023-06-25,Travel,Travel,290.86,Expense
+2023-06-26,Entertainment,Entertainment,32.71,Expense
+2023-07-01,Monthly salary,Salary,3512.62,Income
+2023-07-01,Rent payment,Rent,1351.2,Expense
+2023-07-02,Shopping,Shopping,168.2,Expense
+2023-07-03,Food purchase,Food & Drink,30.07,Expense
+2023-07-04,Shopping,Shopping,76.25,Expense
+2023-07-04,Entertainment,Entertainment,30.47,Expense
+2023-07-10,Utility bills,Utilities,188.47,Expense
+2023-07-11,Food purchase,Food & Drink,36.6,Expense
+2023-07-12,Entertainment,Entertainment,47.61,Expense
+2023-07-14,Food purchase,Food & Drink,45.44,Expense
+2023-07-14,Food purchase,Food & Drink,27.31,Expense
+2023-07-14,Food purchase,Food & Drink,33.65,Expense
+2023-07-16,Food purchase,Food & Drink,15.54,Expense
+2023-07-18,Food purchase,Food & Drink,35.44,Expense
+2023-07-18,Entertainment,Entertainment,34.35,Expense
+2023-07-18,Gym / health,Health & Fitness,43.34,Expense
+2023-07-20,Food purchase,Food & Drink,42.51,Expense
+2023-07-22,Food purchase,Food & Drink,11.88,Expense
+2023-07-22,Food purchase,Food & Drink,44.23,Expense
+2023-07-24,Food purchase,Food & Drink,42.45,Expense
+2023-07-24,Shopping,Shopping,151.73,Expense
+2023-07-26,Food purchase,Food & Drink,29.43,Expense
+2023-07-27,Entertainment,Entertainment,45.11,Expense
+2023-07-28,Food purchase,Food & Drink,46.33,Expense
+2023-08-01,Monthly salary,Salary,3405.98,Income
+2023-08-01,Rent payment,Rent,1354.8,Expense
+2023-08-01,Food purchase,Food & Drink,18.87,Expense
+2023-08-04,Food purchase,Food & Drink,43.47,Expense
+2023-08-06,Gym / health,Health & Fitness,63.16,Expense
+2023-08-07,Food purchase,Food & Drink,21.75,Expense
+2023-08-07,Food purchase,Food & Drink,49.4,Expense
+2023-08-08,Food purchase,Food & Drink,28.38,Expense
+2023-08-10,Utility bills,Utilities,188.88,Expense
+2023-08-12,Food purchase,Food & Drink,22.2,Expense
+2023-08-16,Food purchase,Food & Drink,28.28,Expense
+2023-08-16,Entertainment,Entertainment,18.9,Expense
+2023-08-17,Entertainment,Entertainment,67.44,Expense
+2023-08-18,Food purchase,Food & Drink,27.21,Expense
+2023-08-18,Shopping,Shopping,85.12,Expense
+2023-08-20,Food purchase,Food & Drink,18.22,Expense
+2023-08-20,Food purchase,Food & Drink,41.95,Expense
+2023-08-22,Food purchase,Food & Drink,38.07,Expense
+2023-08-22,Shopping,Shopping,147.01,Expense
+2023-08-23,Food purchase,Food & Drink,47.38,Expense
+2023-08-24,Shopping,Shopping,34.45,Expense
+2023-08-27,Food purchase,Food & Drink,44.25,Expense
+2023-09-01,Monthly salary,Salary,3533.01,Income
+2023-09-01,Rent payment,Rent,1358.4,Expense
+2023-09-04,Food purchase,Food & Drink,40.92,Expense
+2023-09-04,Entertainment,Entertainment,23.86,Expense
+2023-09-05,Shopping,Shopping,96.97,Expense
+2023-09-06,Food purchase,Food & Drink,27.57,Expense
+2023-09-06,Shopping,Shopping,73.28,Expense
+2023-09-06,Shopping,Shopping,157.25,Expense
+2023-09-07,Food purchase,Food & Drink,19.07,Expense
+2023-09-08,Entertainment,Entertainment,30.94,Expense
+2023-09-08,Entertainment,Entertainment,65.06,Expense
+2023-09-10,Utility bills,Utilities,161.36,Expense
+2023-09-12,Food purchase,Food & Drink,26.04,Expense
+2023-09-12,Food purchase,Food & Drink,21.06,Expense
+2023-09-12,Food purchase,Food & Drink,19.27,Expense
+2023-09-13,Food purchase,Food & Drink,45.47,Expense
+2023-09-14,Food purchase,Food & Drink,36.77,Expense
+2023-09-15,Gym / health,Health & Fitness,46.68,Expense
+2023-09-19,Food purchase,Food & Drink,47.9,Expense
+2023-09-20,Food purchase,Food & Drink,27.64,Expense
+2023-09-21,Food purchase,Food & Drink,50.27,Expense
+2023-09-21,Food purchase,Food & Drink,15.19,Expense
+2023-09-23,Shopping,Shopping,143.0,Expense
+2023-09-28,Food purchase,Food & Drink,41.22,Expense
+2023-10-01,Monthly salary,Salary,3393.38,Income
+2023-10-01,Rent payment,Rent,1362.0,Expense
+2023-10-01,Food purchase,Food & Drink,36.74,Expense
+2023-10-02,Food purchase,Food & Drink,23.5,Expense
+2023-10-03,Food purchase,Food & Drink,41.54,Expense
+2023-10-04,Food purchase,Food & Drink,48.63,Expense
+2023-10-05,Shopping,Shopping,73.26,Expense
+2023-10-07,Shopping,Shopping,102.87,Expense
+2023-10-08,Food purchase,Food & Drink,17.78,Expense
+2023-10-10,Utility bills,Utilities,174.14,Expense
+2023-10-13,Food purchase,Food & Drink,19.73,Expense
+2023-10-13,Food purchase,Food & Drink,32.3,Expense
+2023-10-15,Food purchase,Food & Drink,45.81,Expense
+2023-10-17,Entertainment,Entertainment,37.2,Expense
+2023-10-18,Food purchase,Food & Drink,45.05,Expense
+2023-10-18,Food purchase,Food & Drink,16.45,Expense
+2023-10-21,Shopping,Shopping,145.8,Expense
+2023-10-21,Shopping,Shopping,50.1,Expense
+2023-10-22,Food purchase,Food & Drink,47.79,Expense
+2023-10-22,Food purchase,Food & Drink,40.28,Expense
+2023-10-22,Gym / health,Health & Fitness,72.52,Expense
+2023-10-23,Entertainment,Entertainment,29.63,Expense
+2023-10-24,Food purchase,Food & Drink,20.39,Expense
+2023-10-24,Entertainment,Entertainment,63.66,Expense
+2023-10-28,Food purchase,Food & Drink,46.18,Expense
+2023-10-28,Shopping,Shopping,102.54,Expense
+2023-11-01,Monthly salary,Salary,3485.81,Income
+2023-11-01,Rent payment,Rent,1365.6,Expense
+2023-11-01,Shopping,Shopping,210.18,Expense
+2023-11-01,Entertainment,Entertainment,65.47,Expense
+2023-11-03,Food purchase,Food & Drink,46.25,Expense
+2023-11-03,Food purchase,Food & Drink,42.76,Expense
+2023-11-07,Food purchase,Food & Drink,27.8,Expense
+2023-11-07,Food purchase,Food & Drink,24.8,Expense
+2023-11-08,Food purchase,Food & Drink,26.63,Expense
+2023-11-09,Food purchase,Food & Drink,44.42,Expense
+2023-11-09,Shopping,Shopping,162.91,Expense
+2023-11-10,Utility bills,Utilities,151.89,Expense
+2023-11-10,Food purchase,Food & Drink,49.64,Expense
+2023-11-10,Food purchase,Food & Drink,30.26,Expense
+2023-11-10,Entertainment,Entertainment,61.37,Expense
+2023-11-16,Shopping,Shopping,66.69,Expense
+2023-11-18,Food purchase,Food & Drink,50.68,Expense
+2023-11-18,Food purchase,Food & Drink,46.57,Expense
+2023-11-22,Food purchase,Food & Drink,35.53,Expense
+2023-11-22,Entertainment,Entertainment,37.37,Expense
+2023-11-23,Food purchase,Food & Drink,40.13,Expense
+2023-11-23,Food purchase,Food & Drink,50.58,Expense
+2023-11-25,Gym / health,Health & Fitness,76.8,Expense
+2023-11-26,Food purchase,Food & Drink,25.4,Expense
+2023-11-27,Shopping,Shopping,102.73,Expense
+2023-11-28,Food purchase,Food & Drink,23.38,Expense
+2023-12-01,Monthly salary,Salary,3490.69,Income
+2023-12-01,Rent payment,Rent,1369.2,Expense
+2023-12-02,Food purchase,Food & Drink,19.46,Expense
+2023-12-02,Entertainment,Entertainment,20.92,Expense
+2023-12-03,Entertainment,Entertainment,20.78,Expense
+2023-12-04,Entertainment,Entertainment,23.28,Expense
+2023-12-05,Shopping,Shopping,256.73,Expense
+2023-12-05,Entertainment,Entertainment,27.99,Expense
+2023-12-07,Food purchase,Food & Drink,46.78,Expense
+2023-12-07,Food purchase,Food & Drink,49.69,Expense
+2023-12-10,Utility bills,Utilities,154.57,Expense
+2023-12-13,Food purchase,Food & Drink,36.79,Expense
+2023-12-15,Food purchase,Food & Drink,21.22,Expense
+2023-12-15,Food purchase,Food & Drink,29.36,Expense
+2023-12-15,Travel,Travel,393.71,Expense
+2023-12-16,Food purchase,Food & Drink,42.53,Expense
+2023-12-17,Shopping,Shopping,267.78,Expense
+2023-12-18,Food purchase,Food & Drink,46.87,Expense
+2023-12-20,Food purchase,Food & Drink,41.12,Expense
+2023-12-21,Food purchase,Food & Drink,20.03,Expense
+2023-12-23,Food purchase,Food & Drink,12.5,Expense
+2023-12-23,Shopping,Shopping,131.35,Expense
+2023-12-26,Food purchase,Food & Drink,30.42,Expense
+2023-12-26,Shopping,Shopping,127.54,Expense
+2023-12-28,Shopping,Shopping,85.66,Expense
+2023-12-28,Gym / health,Health & Fitness,41.79,Expense
+2024-01-01,Monthly salary,Salary,3504.4,Income
+2024-01-01,Rent payment,Rent,1372.8,Expense
+2024-01-04,Entertainment,Entertainment,52.86,Expense
+2024-01-05,Food purchase,Food & Drink,18.24,Expense
+2024-01-06,Food purchase,Food & Drink,20.11,Expense
+2024-01-08,Food purchase,Food & Drink,21.3,Expense
+2024-01-08,Shopping,Shopping,118.11,Expense
+2024-01-09,Food purchase,Food & Drink,39.02,Expense
+2024-01-09,Shopping,Shopping,110.41,Expense
+2024-01-10,Utility bills,Utilities,172.05,Expense
+2024-01-12,Food purchase,Food & Drink,37.0,Expense
+2024-01-13,Gym / health,Health & Fitness,39.28,Expense
+2024-01-14,Food purchase,Food & Drink,43.33,Expense
+2024-01-18,Shopping,Shopping,119.92,Expense
+2024-01-18,Entertainment,Entertainment,52.3,Expense
+2024-01-19,Food purchase,Food & Drink,14.55,Expense
+2024-01-19,Food purchase,Food & Drink,23.25,Expense
+2024-01-19,Entertainment,Entertainment,20.97,Expense
+2024-01-20,Food purchase,Food & Drink,25.3,Expense
+2024-01-22,Food purchase,Food & Drink,17.59,Expense
+2024-01-22,Entertainment,Entertainment,38.22,Expense
+2024-01-23,Food purchase,Food & Drink,24.66,Expense
+2024-01-24,Food purchase,Food & Drink,38.91,Expense
+2024-01-24,Food purchase,Food & Drink,42.07,Expense
+2024-01-25,Food purchase,Food & Drink,32.35,Expense
+2024-01-26,Food purchase,Food & Drink,34.22,Expense
+2024-01-27,Food purchase,Food & Drink,29.35,Expense
+2024-02-01,Monthly salary,Salary,3550.53,Income
+2024-02-01,Rent payment,Rent,1376.4,Expense
+2024-02-05,Food purchase,Food & Drink,11.49,Expense
+2024-02-05,Entertainment,Entertainment,25.84,Expense
+2024-02-10,Utility bills,Utilities,161.04,Expense
+2024-02-10,Food purchase,Food & Drink,30.27,Expense
+2024-02-12,Food purchase,Food & Drink,30.8,Expense
+2024-02-12,Gym / health,Health & Fitness,53.12,Expense
+2024-02-13,Food purchase,Food & Drink,20.18,Expense
+2024-02-13,Shopping,Shopping,135.36,Expense
+2024-02-14,Food purchase,Food & Drink,36.35,Expense
+2024-02-14,Food purchase,Food & Drink,50.1,Expense
+2024-02-15,Food purchase,Food & Drink,48.47,Expense
+2024-02-15,Food purchase,Food & Drink,18.73,Expense
+2024-02-17,Food purchase,Food & Drink,14.35,Expense
+2024-02-18,Food purchase,Food & Drink,41.08,Expense
+2024-02-19,Shopping,Shopping,140.29,Expense
+2024-02-20,Shopping,Shopping,112.86,Expense
+2024-02-21,Food purchase,Food & Drink,20.99,Expense
+2024-02-21,Food purchase,Food & Drink,31.21,Expense
+2024-02-24,Food purchase,Food & Drink,33.38,Expense
+2024-02-24,Food purchase,Food & Drink,42.0,Expense
+2024-02-26,Food purchase,Food & Drink,32.69,Expense
+2024-02-27,Food purchase,Food & Drink,31.51,Expense
+2024-02-28,Entertainment,Entertainment,65.78,Expense
+2024-03-01,Monthly salary,Salary,3481.73,Income
+2024-03-01,Rent payment,Rent,1380.0,Expense
+2024-03-02,Entertainment,Entertainment,45.57,Expense
+2024-03-05,Entertainment,Entertainment,50.2,Expense
+2024-03-06,Food purchase,Food & Drink,45.02,Expense
+2024-03-07,Food purchase,Food & Drink,29.2,Expense
+2024-03-07,Shopping,Shopping,170.44,Expense
+2024-03-08,Food purchase,Food & Drink,34.94,Expense
+2024-03-09,Food purchase,Food & Drink,20.78,Expense
+2024-03-09,Entertainment,Entertainment,46.27,Expense
+2024-03-10,Utility bills,Utilities,167.58,Expense
+2024-03-10,Food purchase,Food & Drink,22.08,Expense
+2024-03-10,Food purchase,Food & Drink,46.11,Expense
+2024-03-10,Food purchase,Food & Drink,32.77,Expense
+2024-03-11,Food purchase,Food & Drink,20.51,Expense
+2024-03-15,Food purchase,Food & Drink,45.7,Expense
+2024-03-15,Entertainment,Entertainment,38.38,Expense
+2024-03-17,Shopping,Shopping,71.64,Expense
+2024-03-18,Food purchase,Food & Drink,49.05,Expense
+2024-03-20,Gym / health,Health & Fitness,53.68,Expense
+2024-03-22,Food purchase,Food & Drink,47.96,Expense
+2024-03-22,Food purchase,Food & Drink,51.36,Expense
+2024-03-27,Food purchase,Food & Drink,41.93,Expense
+2024-03-28,Food purchase,Food & Drink,23.05,Expense
+2024-03-28,Food purchase,Food & Drink,32.7,Expense
+2024-03-28,Shopping,Shopping,159.54,Expense
+2024-04-01,Monthly salary,Salary,3464.76,Income
+2024-04-01,Rent payment,Rent,1383.6,Expense
+2024-04-01,Food purchase,Food & Drink,18.67,Expense
+2024-04-01,Food purchase,Food & Drink,35.01,Expense
+2024-04-01,Food purchase,Food & Drink,17.8,Expense
+2024-04-01,Shopping,Shopping,159.65,Expense
+2024-04-02,Food purchase,Food & Drink,42.17,Expense
+2024-04-02,Food purchase,Food & Drink,12.41,Expense
+2024-04-04,Shopping,Shopping,59.3,Expense
+2024-04-05,Food purchase,Food & Drink,24.3,Expense
+2024-04-06,Food purchase,Food & Drink,29.54,Expense
+2024-04-06,Entertainment,Entertainment,66.75,Expense
+2024-04-07,Food purchase,Food & Drink,33.89,Expense
+2024-04-07,Food purchase,Food & Drink,29.4,Expense
+2024-04-08,Food purchase,Food & Drink,22.63,Expense
+2024-04-09,Gym / health,Health & Fitness,55.32,Expense
+2024-04-10,Utility bills,Utilities,173.08,Expense
+2024-04-10,Shopping,Shopping,55.35,Expense
+2024-04-13,Food purchase,Food & Drink,45.85,Expense
+2024-04-13,Food purchase,Food & Drink,14.43,Expense
+2024-04-13,Food purchase,Food & Drink,47.57,Expense
+2024-04-16,Shopping,Shopping,62.65,Expense
+2024-04-16,Entertainment,Entertainment,42.06,Expense
+2024-04-17,Entertainment,Entertainment,42.93,Expense
+2024-04-19,Food purchase,Food & Drink,14.15,Expense
+2024-04-23,Shopping,Shopping,134.88,Expense
+2024-04-24,Food purchase,Food & Drink,36.01,Expense
+2024-05-01,Monthly salary,Salary,3402.43,Income
+2024-05-01,Rent payment,Rent,1387.2,Expense
+2024-05-01,Food purchase,Food & Drink,37.62,Expense
+2024-05-03,Food purchase,Food & Drink,44.92,Expense
+2024-05-07,Food purchase,Food & Drink,42.98,Expense
+2024-05-07,Food purchase,Food & Drink,15.72,Expense
+2024-05-07,Food purchase,Food & Drink,28.31,Expense
+2024-05-10,Utility bills,Utilities,182.1,Expense
+2024-05-10,Food purchase,Food & Drink,40.34,Expense
+2024-05-11,Food purchase,Food & Drink,29.33,Expense
+2024-05-15,Shopping,Shopping,162.99,Expense
+2024-05-15,Entertainment,Entertainment,17.97,Expense
+2024-05-16,Shopping,Shopping,62.61,Expense
+2024-05-17,Food purchase,Food & Drink,13.28,Expense
+2024-05-18,Food purchase,Food & Drink,44.35,Expense
+2024-05-18,Food purchase,Food & Drink,21.5,Expense
+2024-05-20,Food purchase,Food & Drink,30.78,Expense
+2024-05-21,Gym / health,Health & Fitness,87.04,Expense
+2024-05-25,Food purchase,Food & Drink,29.97,Expense
+2024-05-26,Shopping,Shopping,163.63,Expense
+2024-05-27,Entertainment,Entertainment,57.03,Expense
+2024-06-01,Monthly salary,Salary,3453.17,Income
+2024-06-01,Rent payment,Rent,1390.8,Expense
+2024-06-03,Food purchase,Food & Drink,36.49,Expense
+2024-06-04,Food purchase,Food & Drink,26.56,Expense
+2024-06-04,Shopping,Shopping,131.14,Expense
+2024-06-05,Food purchase,Food & Drink,14.63,Expense
+2024-06-07,Food purchase,Food & Drink,49.83,Expense
+2024-06-07,Shopping,Shopping,163.65,Expense
+2024-06-10,Utility bills,Utilities,208.94,Expense
+2024-06-11,Food purchase,Food & Drink,30.41,Expense
+2024-06-11,Shopping,Shopping,153.23,Expense
+2024-06-15,Food purchase,Food & Drink,41.6,Expense
+2024-06-15,Food purchase,Food & Drink,50.92,Expense
+2024-06-15,Food purchase,Food & Drink,20.32,Expense
+2024-06-18,Food purchase,Food & Drink,34.79,Expense
+2024-06-19,Entertainment,Entertainment,25.24,Expense
+2024-06-19,Gym / health,Health & Fitness,54.46,Expense
+2024-06-19,Travel,Travel,252.44,Expense
+2024-06-20,Food purchase,Food & Drink,46.03,Expense
+2024-06-21,Food purchase,Food & Drink,30.76,Expense
+2024-06-21,Food purchase,Food & Drink,24.25,Expense
+2024-06-21,Food purchase,Food & Drink,18.68,Expense
+2024-06-21,Food purchase,Food & Drink,46.46,Expense
+2024-06-22,Shopping,Shopping,120.81,Expense
+2024-06-23,Food purchase,Food & Drink,46.06,Expense
+2024-06-27,Food purchase,Food & Drink,28.52,Expense
+2024-06-28,Entertainment,Entertainment,22.0,Expense
+2024-07-01,Monthly salary,Salary,3620.06,Income
+2024-07-01,Rent payment,Rent,1394.4,Expense
+2024-07-01,Food purchase,Food & Drink,32.77,Expense
+2024-07-01,Food purchase,Food & Drink,50.38,Expense
+2024-07-02,Food purchase,Food & Drink,17.31,Expense
+2024-07-04,Food purchase,Food & Drink,31.52,Expense
+2024-07-04,Food purchase,Food & Drink,39.58,Expense
+2024-07-04,Food purchase,Food & Drink,23.28,Expense
+2024-07-04,Entertainment,Entertainment,18.15,Expense
+2024-07-06,Food purchase,Food & Drink,47.62,Expense
+2024-07-06,Food purchase,Food & Drink,28.47,Expense
+2024-07-07,Entertainment,Entertainment,38.04,Expense
+2024-07-08,Food purchase,Food & Drink,25.25,Expense
+2024-07-08,Food purchase,Food & Drink,17.83,Expense
+2024-07-10,Utility bills,Utilities,204.03,Expense
+2024-07-13,Food purchase,Food & Drink,38.09,Expense
+2024-07-13,Entertainment,Entertainment,41.3,Expense
+2024-07-15,Shopping,Shopping,39.33,Expense
+2024-07-16,Shopping,Shopping,73.85,Expense
+2024-07-18,Shopping,Shopping,125.68,Expense
+2024-07-20,Shopping,Shopping,86.97,Expense
+2024-07-22,Entertainment,Entertainment,37.19,Expense
+2024-07-23,Gym / health,Health & Fitness,65.68,Expense
+2024-07-24,Food purchase,Food & Drink,45.89,Expense
+2024-08-01,Monthly salary,Salary,3452.84,Income
+2024-08-01,Rent payment,Rent,1398.0,Expense
+2024-08-01,Food purchase,Food & Drink,46.01,Expense
+2024-08-02,Food purchase,Food & Drink,33.95,Expense
+2024-08-05,Food purchase,Food & Drink,51.92,Expense
+2024-08-05,Shopping,Shopping,101.34,Expense
+2024-08-06,Food purchase,Food & Drink,30.1,Expense
+2024-08-06,Shopping,Shopping,167.12,Expense
+2024-08-07,Food purchase,Food & Drink,23.26,Expense
+2024-08-08,Entertainment,Entertainment,22.23,Expense
+2024-08-10,Utility bills,Utilities,200.4,Expense
+2024-08-10,Shopping,Shopping,102.03,Expense
+2024-08-12,Food purchase,Food & Drink,43.57,Expense
+2024-08-15,Food purchase,Food & Drink,25.71,Expense
+2024-08-15,Food purchase,Food & Drink,49.54,Expense
+2024-08-16,Food purchase,Food & Drink,25.36,Expense
+2024-08-16,Gym / health,Health & Fitness,89.13,Expense
+2024-08-18,Food purchase,Food & Drink,51.65,Expense
+2024-08-21,Food purchase,Food & Drink,29.79,Expense
+2024-08-22,Food purchase,Food & Drink,43.76,Expense
+2024-08-24,Food purchase,Food & Drink,15.74,Expense
+2024-08-24,Food purchase,Food & Drink,12.56,Expense
+2024-08-27,Food purchase,Food & Drink,36.17,Expense
+2024-08-28,Shopping,Shopping,53.25,Expense
+2024-08-28,Entertainment,Entertainment,43.9,Expense
+2024-09-01,Monthly salary,Salary,3500.88,Income
+2024-09-01,Rent payment,Rent,1401.6,Expense
+2024-09-02,Shopping,Shopping,83.07,Expense
+2024-09-02,Entertainment,Entertainment,24.03,Expense
+2024-09-03,Shopping,Shopping,115.2,Expense
+2024-09-05,Food purchase,Food & Drink,23.11,Expense
+2024-09-06,Food purchase,Food & Drink,12.95,Expense
+2024-09-06,Food purchase,Food & Drink,22.45,Expense
+2024-09-07,Food purchase,Food & Drink,24.0,Expense
+2024-09-07,Entertainment,Entertainment,24.39,Expense
+2024-09-08,Food purchase,Food & Drink,46.82,Expense
+2024-09-09,Gym / health,Health & Fitness,89.76,Expense
+2024-09-10,Utility bills,Utilities,165.72,Expense
+2024-09-10,Food purchase,Food & Drink,40.98,Expense
+2024-09-11,Food purchase,Food & Drink,51.6,Expense
+2024-09-11,Food purchase,Food & Drink,39.48,Expense
+2024-09-12,Food purchase,Food & Drink,19.86,Expense
+2024-09-13,Food purchase,Food & Drink,46.65,Expense
+2024-09-13,Food purchase,Food & Drink,39.27,Expense
+2024-09-14,Shopping,Shopping,85.68,Expense
+2024-09-15,Food purchase,Food & Drink,25.94,Expense
+2024-09-21,Entertainment,Entertainment,43.52,Expense
+2024-09-24,Shopping,Shopping,65.01,Expense
+2024-09-25,Food purchase,Food & Drink,33.38,Expense
+2024-09-27,Entertainment,Entertainment,56.79,Expense
+2024-09-28,Food purchase,Food & Drink,32.31,Expense
+2024-10-01,Monthly salary,Salary,3391.39,Income
+2024-10-01,Rent payment,Rent,1405.2,Expense
+2024-10-01,Food purchase,Food & Drink,19.62,Expense
+2024-10-01,Entertainment,Entertainment,57.86,Expense
+2024-10-03,Food purchase,Food & Drink,22.55,Expense
+2024-10-04,Food purchase,Food & Drink,22.94,Expense
+2024-10-05,Food purchase,Food & Drink,33.57,Expense
+2024-10-05,Food purchase,Food & Drink,12.29,Expense
+2024-10-06,Shopping,Shopping,141.45,Expense
+2024-10-10,Utility bills,Utilities,168.42,Expense
+2024-10-10,Food purchase,Food & Drink,15.39,Expense
+2024-10-10,Food purchase,Food & Drink,12.74,Expense
+2024-10-11,Food purchase,Food & Drink,25.6,Expense
+2024-10-12,Food purchase,Food & Drink,52.4,Expense
+2024-10-14,Entertainment,Entertainment,40.45,Expense
+2024-10-15,Food purchase,Food & Drink,32.99,Expense
+2024-10-15,Entertainment,Entertainment,34.14,Expense
+2024-10-17,Shopping,Shopping,165.61,Expense
+2024-10-20,Food purchase,Food & Drink,25.71,Expense
+2024-10-22,Food purchase,Food & Drink,36.84,Expense
+2024-10-22,Entertainment,Entertainment,62.05,Expense
+2024-10-24,Food purchase,Food & Drink,23.16,Expense
+2024-10-26,Food purchase,Food & Drink,13.33,Expense
+2024-10-26,Food purchase,Food & Drink,27.5,Expense
+2024-10-26,Gym / health,Health & Fitness,80.03,Expense
+2024-10-27,Food purchase,Food & Drink,21.56,Expense
+2024-10-28,Shopping,Shopping,105.98,Expense
+2024-11-01,Monthly salary,Salary,3547.08,Income
+2024-11-01,Rent payment,Rent,1408.8,Expense
+2024-11-02,Food purchase,Food & Drink,22.64,Expense
+2024-11-02,Shopping,Shopping,117.29,Expense
+2024-11-03,Food purchase,Food & Drink,28.76,Expense
+2024-11-08,Food purchase,Food & Drink,13.14,Expense
+2024-11-10,Utility bills,Utilities,186.55,Expense
+2024-11-10,Food purchase,Food & Drink,23.08,Expense
+2024-11-11,Entertainment,Entertainment,25.63,Expense
+2024-11-12,Shopping,Shopping,169.62,Expense
+2024-11-12,Entertainment,Entertainment,31.21,Expense
+2024-11-15,Gym / health,Health & Fitness,55.88,Expense
+2024-11-19,Food purchase,Food & Drink,43.39,Expense
+2024-11-21,Food purchase,Food & Drink,36.49,Expense
+2024-11-23,Food purchase,Food & Drink,46.95,Expense
+2024-11-24,Food purchase,Food & Drink,30.16,Expense
+2024-11-25,Shopping,Shopping,257.81,Expense
+2024-11-26,Food purchase,Food & Drink,43.38,Expense
+2024-11-26,Shopping,Shopping,130.24,Expense
+2024-11-27,Food purchase,Food & Drink,15.62,Expense
+2024-11-28,Food purchase,Food & Drink,15.57,Expense
+2024-11-28,Food purchase,Food & Drink,29.21,Expense
+2024-12-01,Monthly salary,Salary,3468.57,Income
+2024-12-01,Rent payment,Rent,1412.4,Expense
+2024-12-02,Shopping,Shopping,83.32,Expense
+2024-12-05,Food purchase,Food & Drink,35.83,Expense
+2024-12-08,Food purchase,Food & Drink,16.52,Expense
+2024-12-08,Shopping,Shopping,98.52,Expense
+2024-12-09,Food purchase,Food & Drink,50.06,Expense
+2024-12-10,Utility bills,Utilities,181.62,Expense
+2024-12-10,Food purchase,Food & Drink,41.47,Expense
+2024-12-10,Food purchase,Food & Drink,45.38,Expense
+2024-12-13,Gym / health,Health & Fitness,41.44,Expense
+2024-12-14,Entertainment,Entertainment,25.93,Expense
+2024-12-15,Food purchase,Food & Drink,22.42,Expense
+2024-12-16,Food purchase,Food & Drink,45.48,Expense
+2024-12-16,Food purchase,Food & Drink,14.19,Expense
+2024-12-17,Food purchase,Food & Drink,17.62,Expense
+2024-12-17,Food purchase,Food & Drink,14.55,Expense
+2024-12-17,Entertainment,Entertainment,55.69,Expense
+2024-12-19,Food purchase,Food & Drink,44.1,Expense
+2024-12-19,Shopping,Shopping,268.25,Expense
+2024-12-21,Travel,Travel,369.39,Expense
+2024-12-24,Food purchase,Food & Drink,22.35,Expense
+2024-12-24,Food purchase,Food & Drink,33.46,Expense
+2024-12-26,Shopping,Shopping,129.55,Expense
+2024-12-28,Food purchase,Food & Drink,51.63,Expense
