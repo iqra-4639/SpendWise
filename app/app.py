@@ -4,15 +4,17 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-# Project layout: <root>/app/app.py, <root>/src/*.py, <root>/data/*.csv
+# Project layout: <root>/app/app.py, <root>/src/*.py, <root>/data/*.csv, <root>/models/*
 ROOT_DIR = Path(__file__).resolve().parent.parent
 sys.path.append(str(ROOT_DIR / "src"))
 
-from data_utils import REQUIRED_COLUMNS, load_and_validate
-from expense_prediction import train_and_evaluate
+from data_utils import (LOGICAL_PLACEHOLDER, MANDATORY_COLUMNS, REQUIRED_COLUMNS,
+                        auto_map_columns, clean_transactions, load_and_validate)
+from expense_prediction import load_saved_results, monthly_expense_totals, train_and_evaluate
 from spending_patterns import analyze_spending_patterns
 
 DEFAULT_DATA_PATH = ROOT_DIR / "data" / "Personal_Finance_Dataset.csv"
+SAVED_RESULTS_PATH = ROOT_DIR / "models" / "default_results.joblib"
 HIGH_UNCERTAINTY_RATIO = 0.25   # warn when typical error > 25% of the forecast
 SHORT_HISTORY_MONTHS = 24       # warn when fewer months than this are available
 SAMPLE_CSV = (
@@ -75,10 +77,15 @@ with st.sidebar:
 
     st.subheader("📁 Upload Your Data")
     uploaded_file = st.file_uploader("Upload a transaction CSV", type=["csv"])
-    with st.expander("Required CSV format"):
-        st.write("Your file needs these columns, spelled exactly:")
+    with st.expander("What format does my file need?"):
+        st.write("A **date** column and a numeric **amount** column are required. "
+                 "Type (Expense/Income), Category and Description are optional, and header "
+                 "names are matched loosely (for example *Txn Date*, *Details*, *Debit*). "
+                 "You can check the detected columns below after uploading.")
+        st.write("Without a Type column, negative amounts count as expenses; if nothing is "
+                 "negative, every row counts as an expense.")
+        st.write("About 18 months of history or more is needed for predictions.")
         st.code(", ".join(REQUIRED_COLUMNS), language=None)
-        st.write("Type must be Expense or Income. About 18 months of history or more is needed for predictions.")
         st.download_button("⬇️ Download sample CSV", SAMPLE_CSV.encode("utf-8"),
                            file_name="SpendWise_sample.csv", mime="text/csv")
     st.divider()
@@ -95,11 +102,32 @@ def load_default_data():
 load_notes = []
 if uploaded_file is not None:
     try:
-        df, load_notes = load_and_validate(uploaded_file)
+        uploaded_file.seek(0)
+        raw = pd.read_csv(uploaded_file)
+    except pd.errors.EmptyDataError:
+        st.error("❌ The file is empty.")
+        st.stop()
+    except Exception as exc:  # unreadable or not a CSV
+        st.error(f"❌ The file could not be read as a CSV: {exc}")
+        st.stop()
+
+    guess = auto_map_columns(raw.columns.astype(str).str.strip())
+    options = [LOGICAL_PLACEHOLDER] + list(raw.columns.astype(str).str.strip())
+    need_attention = any(guess[c] is None for c in MANDATORY_COLUMNS)
+    chosen = {}
+    with st.sidebar.expander("🧭 Column mapping (check this)", expanded=need_attention):
+        st.caption("We guessed which column is which. Change any that look wrong.")
+        for role in ["Date", "Amount", "Type", "Category", "Transaction Description"]:
+            default = guess[role] if guess[role] in options else LOGICAL_PLACEHOLDER
+            pick = st.selectbox(role, options, index=options.index(default),
+                                key=f"map_{role}_{uploaded_file.name}_{uploaded_file.size}")
+            chosen[role] = None if pick == LOGICAL_PLACEHOLDER else pick
+    try:
+        df, load_notes = clean_transactions(raw, column_map=chosen)
         st.success(f"Loaded {len(df):,} transactions from {uploaded_file.name}.")
     except ValueError as exc:
         st.error(f"❌ {exc}")
-        st.info("Fix the file and upload it again, or remove it to use the default dataset.")
+        st.info("Fix the mapping or the file, or remove it to use the default dataset.")
         st.stop()
     except Exception as exc:  # anything unexpected must not crash the app
         st.error(f"❌ Something went wrong while reading the file: {exc}")
@@ -132,8 +160,13 @@ def get_spending_insights(data):
 
 
 @st.cache_data(show_spinner=False)
-def get_prediction_results(data):
-    return train_and_evaluate(data)
+def get_prediction_results(data, try_saved):
+    """Default data: load the pre-trained results (SOP-7.12). Uploads: train once."""
+    if try_saved:
+        saved = load_saved_results(SAVED_RESULTS_PATH, monthly_expense_totals(data))
+        if saved is not None:
+            return saved, True
+    return train_and_evaluate(data), False
 
 
 # --------------------------------------------------
@@ -148,7 +181,7 @@ with st.sidebar:
     if filter_key not in st.session_state:
         st.session_state[filter_key] = (min_date, max_date)
 
-    if st.button("↺ Reset All Filters", use_container_width=True):
+    if st.button("↺ Reset All Filters", width="stretch"):
         st.session_state[filter_key] = (min_date, max_date)
         st.rerun()
 
@@ -159,7 +192,7 @@ with st.sidebar:
     st.divider()
     st.metric("Total Transactions", f"{len(df):,}")
     st.divider()
-    st.caption("💗 SpendWise v1.0")
+    st.caption("💗 SpendWise v1.1")
 
 # --------------------------------------------------
 # DATE FILTERING
@@ -226,6 +259,18 @@ with overview_tab:
         st.info("No category data available.")
 
     st.divider()
+    st.subheader("📅 Monthly Spending")
+    if not expenses.empty:
+        monthly_by_category = (
+            expenses.assign(Month=expenses["Date"].dt.to_period("M").dt.to_timestamp())
+            .pivot_table(index="Month", columns="Category", values="Amount", aggfunc="sum")
+            .fillna(0))
+        st.bar_chart(monthly_by_category, x_label="Month", y_label="Expenses by category")
+        st.caption("Each bar is one month, split by category.")
+    else:
+        st.info("No expense data for this date range.")
+
+    st.divider()
     st.subheader("⚖️ Income vs Expenses")
     comparison = pd.DataFrame({"Amount": [total_income, total_expenses]}, index=["Income", "Expenses"])
     st.bar_chart(comparison, y="Amount", color="#9ACDBB")
@@ -254,9 +299,10 @@ with ai_tab:
     # 2. Machine-learning prediction (full history)
     st.markdown("### 🔮 Machine Learning Expense Prediction")
     prediction_results = None
+    from_saved = False
     try:
-        with st.spinner("Evaluating machine learning models. Please wait..."):
-            prediction_results = get_prediction_results(df)
+        with st.spinner("Preparing the prediction models. Please wait..."):
+            prediction_results, from_saved = get_prediction_results(df, uploaded_file is None)
     except ValueError as exc:
         st.error(f"Prediction could not be completed: {exc}")
         st.info("Upload a file with more monthly expense history to enable predictions.")
@@ -272,14 +318,21 @@ with ai_tab:
         m1, m2, m3 = st.columns(3)
         m1.metric(f"Predicted Expenses — {forecast_month.strftime('%B %Y')}", f"{pred:,.2f}")
         m2.metric("Typical error (± held-out MAE)", f"{typical_error:,.2f}")
-        m3.metric("Selected model", r["best_model"])
-        st.caption(f"Training and evaluation took {r['elapsed_seconds']:.2f} s on "
-                   f"{r['n_months']} months of history.")
+        m3.metric("Forecast method", r["recommended_method"])
+        if from_saved:
+            st.caption(f"Loaded the pre-trained model (trained {r['trained_at']}) on "
+                       f"{r['n_months']} months of history; nothing was retrained.")
+        else:
+            st.caption(f"Trained on your file in {r['elapsed_seconds']:.2f} s using "
+                       f"{r['n_months']} months of history.")
+        st.caption(r["recommendation_reason"])
+        if r["recommended_method"] != r["best_model"]:
+            st.caption(f"For comparison, {r['best_model']} forecasts {r['ml_forecast']:,.2f}.")
 
         # When is the model unsure? Say so instead of hiding it.
         if not r["beats_baseline"]:
-            st.warning("The selected model did not beat the simple baselines on validation "
-                       "data, so treat this forecast with extra caution.")
+            st.warning("The machine-learning models did not beat the simple baselines in "
+                       "cross-validation, so treat this forecast with extra caution.")
         if r["n_months"] < SHORT_HISTORY_MONTHS:
             st.warning(f"Only {r['n_months']} months of history are available; "
                        "forecasts get more reliable with more data.")
@@ -330,19 +383,22 @@ with ai_tab:
 
         st.divider()
 
-        # 5. Model comparison: training vs validation
-        st.markdown("#### 📊 Model Comparison: Training vs Validation")
-        st.caption(f"Chronological split. Train: {r['split_info']['train']}. "
-                   f"Validation: {r['split_info']['validation']}. Test: {r['split_info']['test']}. "
+        # 5. Model comparison: cross-validation (training vs validation)
+        st.markdown("#### 📊 Model Comparison: Training vs Cross-Validation")
+        si = r["split_info"]
+        st.caption(f"Chronological split. Development months: {si['development']}. "
+                   f"Test months (kept aside): {si['test']}. Validation: {si['cross_validation']}. "
                    "A large gap between validation and training MAE suggests overfitting.")
         st.dataframe(
             r["model_results"].style.format({
                 "Training MAE": "{:.2f}", "Validation MAE": "{:.2f}",
+                "Validation MAE Std": "{:.2f}",
                 "Validation MAPE (%)": "{:.2f}%", "Gap (Val - Train MAE)": "{:+.2f}"}),
-            use_container_width=True, hide_index=True)
-        st.caption("The selected model is the ML model with the lowest validation MAE. "
-                   + (f"Its settings were tuned on the validation set: {r['best_params']}."
-                      if r["best_params"] else ""))
+            width="stretch", hide_index=True)
+        st.caption("Validation MAE is the mean over the folds, and Std shows how much it moves "
+                   "between folds. The selected ML model has the lowest validation MAE"
+                   + (f"; its settings were tuned the same way: {r['best_params']}."
+                      if r["best_params"] else "."))
 
         # 6. Final test evaluation (all methods)
         st.markdown("#### 🎯 Final Test Set Evaluation (all methods)")
@@ -350,7 +406,7 @@ with ai_tab:
             r["test_results"].style.format({
                 "MAE": "{:.2f}", "RMSE": "{:.2f}", "R²": "{:.3f}",
                 "MAPE (%)": "{:.2f}%", "Budget Call Accuracy (%)": "{:.0f}%"}),
-            use_container_width=True, hide_index=True)
+            width="stretch", hide_index=True)
         st.caption("Budget Call Accuracy: how often the forecast correctly says over or under a "
                    "budget, where the budget is simulated as the previous 3 months' average.")
         t = r["test_metrics"]
@@ -368,7 +424,26 @@ with ai_tab:
                 "Actual Expenses": "{:,.2f}", "Predicted Expenses": "{:,.2f}",
                 "Signed Error (Pred - Actual)": "{:+,.2f}", "Absolute Error": "{:,.2f}",
                 "Error (%)": "{:.1f}%"}),
-            use_container_width=True, hide_index=True)
+            width="stretch", hide_index=True)
+        st.markdown("**Errors grouped by likely cause**")
+        st.dataframe(r["error_summary"].style.format({"Mean Abs Error": "{:,.2f}"}),
+                     width="stretch", hide_index=True)
+
+        # 8. Why is the error what it is?
+        noise = r.get("noise")
+        if noise:
+            with st.expander("❓ How predictable is this data? (why the error is not smaller)"):
+                n1, n2, n3 = st.columns(3)
+                n1.metric("Best-case error if the true average were known",
+                          f"{noise['oracle_mae_pct']:.1f}%")
+                n2.metric("Month-to-month correlation", f"{noise['lag1_autocorr']:.2f}")
+                n3.metric("Spread of monthly totals (CV)", f"{noise['cv_pct']:.1f}%")
+                st.write(noise["verdict"])
+                if noise["horizon_floor"]:
+                    floor = ", ".join(f"{h} month(s): {v:.1f}%"
+                                      for h, v in noise["horizon_floor"].items())
+                    st.caption(f"Best-case error when forecasting the total of several months "
+                               f"together shrinks as the period grows: {floor}.")
 
 # ==================================================
 # TRANSACTION HISTORY
@@ -408,7 +483,7 @@ with transactions_tab:
         display_df = transaction_view.sort_values(by="Date", ascending=False).copy()
         display_df["Date"] = display_df["Date"].dt.strftime("%Y-%m-%d")
         with st.container(border=True):
-            st.dataframe(display_df, use_container_width=True, hide_index=True, height=480)
+            st.dataframe(display_df, width="stretch", hide_index=True, height=480)
     else:
         st.info("No transactions match your selected filters.")
 

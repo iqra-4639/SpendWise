@@ -1,0 +1,5 @@
+Likely Cause,Months,Mean Abs Error
+Model fell back to the long-run average,6,3165.810175788247
+Ordinary month-to-month variation (noisy monthly totals),3,3499.633493203431
+Seasonal peak under-predicted (shopping/travel),1,2531.4752352482847
+Unusually low month (few or small purchases),1,6007.341821906004

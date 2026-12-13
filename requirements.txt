@@ -1,6 +1,11 @@
-streamlit
-pandas
-numpy
-scikit-learn
-matplotlib
-seaborn
+# Versions this project was built and tested with. If your own versions differ,
+# run  pip freeze | findstr /i "streamlit pandas numpy scikit-learn matplotlib seaborn joblib"
+# in your venv and paste your exact versions here before submitting (Appendix E).
+streamlit==1.68.0
+pandas==3.0.6
+numpy==2.5.4
+scikit-learn==1.9.1
+joblib==1.6.0
+matplotlib==3.11.2
+seaborn==0.13.2
+pytest==9.2.0
